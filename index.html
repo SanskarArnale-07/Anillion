@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>ANILLION — 16-Bit Reverse Trivia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles/main.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- FULL-BLEED 16-BIT PIXEL ART TOWER CANVAS -->
+    <canvas id="towerCanvas" aria-label="16-bit Pixel Art Tower Scene"></canvas>
+
+    <!-- SUBTLE PIXEL SCANLINE & VIGNETTE OVERLAY -->
+    <div class="crt-overlay" aria-hidden="true"></div>
+
+    <!-- FLOATING TOP HUD -->
+    <header class="top-hud">
+      <div class="pixel-badge hud-left">
+        <div class="hud-label">ALTITUDE</div>
+        <div id="hudFloor" class="font-pixel floor-readout">FL 000</div>
+        <div id="hudZone" class="font-pixel zone-readout">STARTER VILLAGE</div>
+      </div>
+
+      <div id="hudCenter" class="hud-center hud-hidden">
+        <div id="roundPips" class="round-pips" aria-label="Round progress"></div>
+        <div id="hudRound" class="font-pixel hud-progress-label">LOADING</div>
+      </div>
+
+      <div class="hud-right">
+        <div class="pixel-badge hud-score-badge">
+          <div class="hud-label">SCORE</div>
+          <div id="hudScore" class="font-pixel score-readout">000F</div>
+        </div>
+        <button id="audioToggleBtn" class="audio-btn" type="button" title="Toggle Retro SFX">SFX: ON</button>
+      </div>
+    </header>
+
+    <!-- FLOATING UI STAGE OVER FULL-BLEED CANVAS -->
+    <main class="ui-stage">
+      <!-- VIEW 1: TITLE SCREEN -->
+      <section id="viewTitle" class="view-section active">
+        <div class="title-hero">
+          <h1 class="font-pixel hero-logo">ANILLION</h1>
+          <div class="font-pixel hero-tag">THE DAILY CLIMB</div>
+          <div class="subtitle">OBSCURE PICKS CLIMB HIGHER!</div>
+        </div>
+
+        <div class="rpg-box pixel-card title-card">
+          <div class="mode-switch" role="group" aria-label="Game Mode">
+            <button id="modeDailyBtn" class="font-pixel mode-tab active" type="button" data-mode="daily">DAILY CLIMB (7)</button>
+            <button id="modeFreeBtn" class="font-pixel mode-tab" type="button" data-mode="free">FREE CLIMB (5)</button>
+          </div>
+
+          <p id="ruleRoundsLine" class="rule-summary">7 prompts today • Rarer answers climb higher • 3s read, 25s to answer</p>
+
+          <div class="rank-legend">
+            <div class="legend-chip"><span class="rank-dot" style="background: var(--rank-E)">E</span><span>+10F</span></div>
+            <div class="legend-chip"><span class="rank-dot" style="background: var(--rank-D)">D</span><span>+20F</span></div>
+            <div class="legend-chip"><span class="rank-dot" style="background: var(--rank-C)">C</span><span>+40F</span></div>
+            <div class="legend-chip"><span class="rank-dot" style="background: var(--rank-B)">B</span><span>+60F</span></div>
+            <div class="legend-chip"><span class="rank-dot" style="background: var(--rank-A)">A</span><span>+85F</span></div>
+            <div class="legend-chip"><span class="rank-dot" style="background: var(--rank-S)">S</span><span>+100F</span></div>
+          </div>
+
+          <div id="loadError" class="load-error" role="alert" hidden></div>
+          <div id="dailyStatusBox" class="daily-status-box" hidden>
+            <div id="dailyStatusText" class="font-pixel daily-status-text">TODAY'S DAILY COMPLETED • FL 000</div>
+            <div class="daily-actions">
+              <button id="viewDailySummaryBtn" class="pixel-btn btn-secondary" type="button">VIEW TODAY'S SUMMARY</button>
+              <button id="switchToFreeBtn" class="pixel-btn" type="button">PLAY FREE CLIMB</button>
+            </div>
+          </div>
+          <button id="startBtn" class="pixel-btn" type="button" disabled>LOADING DATA...</button>
+        </div>
+
+        <footer id="consoleFooter" class="console-footer">
+          English, Romaji &amp; short names accepted • Max 700F
+        </footer>
+      </section>
+
+      <!-- VIEW 2: ACTIVE GAMEPLAY -->
+      <section id="viewPlay" class="view-section play-view">
+        <div class="play-center-stage">
+          <div class="rpg-box pixel-card prompt-card">
+            <div id="phaseBanner" class="font-pixel phase-banner buffer">GET READY...</div>
+            <div id="promptText" class="font-pixel prompt-text">Loading prompt...</div>
+
+            <div class="timer-wrapper">
+              <div class="timer-meta">
+                <span id="timerLabel">READ BUFFER</span>
+                <span id="timerSeconds" class="timer-seconds">3.0s</span>
+              </div>
+              <div class="timer-track">
+                <div id="timerFill" class="timer-fill buffer"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Animated Rank Badge / Result Card -->
+          <div id="rankPopup" class="rank-popup pixel-card" aria-live="polite">
+            <div id="rankPopupTier" class="font-pixel rank-popup-tier">S-RANK</div>
+            <div id="rankPopupName" class="font-pixel rank-popup-name">BON CLAY</div>
+            <div id="rankPopupPts" class="font-pixel rank-popup-pts">+100 FLOORS!</div>
+          </div>
+        </div>
+
+        <!-- Bottom Floating Input Dock -->
+        <div class="bottom-dock pixel-card">
+          <form id="answerForm" class="input-form" autocomplete="off">
+            <input
+              id="answerInput"
+              class="answer-input"
+              type="text"
+              placeholder="Wait for countdown..."
+              autocomplete="off"
+              autocorrect="off"
+              autocapitalize="off"
+              spellcheck="false"
+              disabled
+            />
+            <button id="submitBtn" class="pixel-btn submit-btn" type="submit" disabled>GO!</button>
+          </form>
+
+          <div id="fuzzyConfirmBar" class="fuzzy-confirm-bar" role="region" aria-live="polite" hidden>
+            <span id="fuzzyConfirmText" class="fuzzy-confirm-text">Did you mean "..."?</span>
+            <div class="fuzzy-confirm-actions">
+              <button id="fuzzyYesBtn" class="font-pixel fuzzy-btn fuzzy-yes" type="button">Yes (Enter)</button>
+              <button id="fuzzyNoBtn" class="font-pixel fuzzy-btn fuzzy-no" type="button">No / Keep Typing (Esc)</button>
+            </div>
+          </div>
+
+          <div class="dock-meta-row">
+            <div id="feedbackLine" class="feedback-line">Think of a rare, valid answer!</div>
+            <div id="historyChips" class="history-chips">
+              <span class="history-empty">No floors climbed yet...</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- VIEW 3: END-OF-RUN SUMMARY CARD -->
+      <section id="viewSummary" class="view-section">
+        <div class="rpg-box pixel-card summary-box">
+          <div class="summary-header">
+            <h2 class="font-pixel">CLIMB COMPLETE!</h2>
+            <div id="summaryModeMeta" class="font-pixel summary-mode-meta">DAILY • 2026-11-30</div>
+          </div>
+
+          <div class="summary-total-box">
+            <div class="summary-stat">
+              <div class="summary-stat-label">TOTAL ALTITUDE</div>
+              <div id="summaryTotalFloor" class="font-pixel summary-stat-value">FL 000</div>
+            </div>
+            <div class="summary-stat">
+              <div class="summary-stat-label">ZONE REACHED</div>
+              <div id="summaryZone" class="font-pixel summary-stat-value summary-zone-value">STARTER VILLAGE</div>
+            </div>
+          </div>
+
+          <div id="summaryRows" class="summary-rows"></div>
+
+          <div class="summary-actions">
+            <button id="copyShareBtn" class="pixel-btn btn-secondary" type="button">COPY SHARE CARD</button>
+            <button id="playAgainBtn" class="pixel-btn" type="button">PLAY AGAIN</button>
+            <button id="backToTitleBtn" class="pixel-btn btn-ghost" type="button">TITLE SCREEN</button>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

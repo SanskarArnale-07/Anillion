@@ -1,0 +1,5986 @@
+{
+  "prompts": [
+    {
+      "id": "studio-kyoto-animation",
+      "prompt": "Name an anime produced by Kyoto Animation",
+      "answers": [
+        {
+          "canonical": "A Silent Voice",
+          "aliases": [
+            "a forma da voz",
+            "a silent voice",
+            "a voz do sil ncio",
+            "balsas",
+            "balss",
+            "balss forma",
+            "d ng h nh thanh m",
+            "della",
+            "forma",
+            "forme",
+            "katachi",
+            "koe no katachi",
+            "la forma della voce",
+            "la forme de la voix",
+            "ncio",
+            "sakit",
+            "sakit s s",
+            "shape",
+            "silenciosa",
+            "silent",
+            "thanh",
+            "the shape of voice",
+            "tylus",
+            "tylus balsas",
+            "una voz silenciosa",
+            "voce",
+            "voice",
+            "voix"
+          ],
+          "favourites": 58103,
+          "rank": "E"
+        },
+        {
+          "canonical": "Violet Evergarden",
+          "aliases": [
+            "violet evergarden"
+          ],
+          "favourites": 37899,
+          "rank": "E"
+        },
+        {
+          "canonical": "Clannad: After Story",
+          "aliases": [
+            "after",
+            "clannad",
+            "clannad after story"
+          ],
+          "favourites": 16974,
+          "rank": "D"
+        },
+        {
+          "canonical": "Hyouka",
+          "aliases": [
+            "forbidden",
+            "hyouka",
+            "hyouka forbidden secrets",
+            "secrets"
+          ],
+          "favourites": 13091,
+          "rank": "D"
+        },
+        {
+          "canonical": "K-ON!",
+          "aliases": [
+            "k on",
+            "keion"
+          ],
+          "favourites": 12882,
+          "rank": "D"
+        },
+        {
+          "canonical": "Nichijou - My Ordinary Life",
+          "aliases": [
+            "everyday",
+            "life",
+            "nichijou",
+            "nichijou my ordinary life",
+            "ordinary"
+          ],
+          "favourites": 12162,
+          "rank": "D"
+        },
+        {
+          "canonical": "Miss Kobayashi's Dragon Maid",
+          "aliases": [
+            "kobayashi san chi no maid dragon",
+            "kobayashi san chi no maidragon",
+            "miss kobayashis dragon maid"
+          ],
+          "favourites": 10535,
+          "rank": "C"
+        },
+        {
+          "canonical": "Love, Chunibyo & Other Delusions",
+          "aliases": [
+            "adolescent",
+            "chu 2 byo demo koi ga shitai",
+            "chuunibyou demo koi ga shitai",
+            "date",
+            "grandeur",
+            "love chunibyo other delusions",
+            "mi o gimbaza i kosmiczna faza",
+            "regardless",
+            "regardless of my adolescent delusions of grandeur i want a date",
+            "want"
+          ],
+          "favourites": 10522,
+          "rank": "C"
+        },
+        {
+          "canonical": "Violet Evergarden: the Movie",
+          "aliases": [
+            "violet evergarden",
+            "violet evergarden le film",
+            "violet evergarden movie",
+            "violet evergarden the movie"
+          ],
+          "favourites": 8290,
+          "rank": "C"
+        },
+        {
+          "canonical": "K-ON! Season 2",
+          "aliases": [
+            "k on",
+            "k on 2",
+            "k on 2nd season",
+            "k on season 2",
+            "keion 2"
+          ],
+          "favourites": 8035,
+          "rank": "C"
+        },
+        {
+          "canonical": "Clannad",
+          "aliases": [
+            "clannad"
+          ],
+          "favourites": 8032,
+          "rank": "C"
+        },
+        {
+          "canonical": "The Disappearance of Haruhi Suzumiya",
+          "aliases": [
+            "disappearance",
+            "disparition",
+            "la disparition de haruhi suzumiya",
+            "la scomparsa di haruhi suzumiya",
+            "scomparsa",
+            "shoushitsu",
+            "suzumiya haruhi no shoushitsu",
+            "the disappearance of haruhi suzumiya"
+          ],
+          "favourites": 7166,
+          "rank": "B"
+        },
+        {
+          "canonical": "Beyond the Boundary",
+          "aliases": [
+            "beyond",
+            "beyond the boundary",
+            "beyond the horizon",
+            "boundary",
+            "horizon",
+            "kanata",
+            "kyoukai",
+            "kyoukai no kanata"
+          ],
+          "favourites": 6101,
+          "rank": "B"
+        },
+        {
+          "canonical": "Sound! Euphonium",
+          "aliases": [
+            "hibike euphonium",
+            "r sonne euphonium",
+            "sound euphonium"
+          ],
+          "favourites": 5151,
+          "rank": "B"
+        },
+        {
+          "canonical": "Lucky☆Star",
+          "aliases": [
+            "lucky",
+            "lucky star",
+            "star"
+          ],
+          "favourites": 5112,
+          "rank": "B"
+        },
+        {
+          "canonical": "Liz and the Blue Bird",
+          "aliases": [
+            "bird",
+            "blaue",
+            "blauer",
+            "bleu",
+            "blue",
+            "liz and the blue bird",
+            "liz et loiseau bleu",
+            "liz to aoi tori",
+            "liz und der blaue vogel",
+            "liz und ein blauer vogel",
+            "loiseau",
+            "tori",
+            "vogel"
+          ],
+          "favourites": 4563,
+          "rank": "B"
+        },
+        {
+          "canonical": "The Melancholy of Haruhi Suzumiya",
+          "aliases": [
+            "la m lancolie de haruhi suzumiya",
+            "la malinconia di haruhi suzumiya",
+            "lancolie",
+            "malinconia",
+            "melancholia",
+            "melancholia haruhi suzumiyi",
+            "melancholy",
+            "suzumiya haruhi no yuuutsu",
+            "suzumiyi",
+            "the melancholy of haruhi suzumiya",
+            "yuuutsu"
+          ],
+          "favourites": 4398,
+          "rank": "B"
+        },
+        {
+          "canonical": "Miss Kobayashi's Dragon Maid S",
+          "aliases": [
+            "2",
+            "kobayashi san chi no maid dragon 2nd season",
+            "kobayashi san chi no maidragon s",
+            "miss kobayashis dragon maid s",
+            "s"
+          ],
+          "favourites": 4273,
+          "rank": "A"
+        },
+        {
+          "canonical": "Free! -Iwatobi Swim Club-",
+          "aliases": [
+            "club",
+            "free",
+            "free iwatobi swim club",
+            "iwatobi",
+            "swim"
+          ],
+          "favourites": 3538,
+          "rank": "A"
+        },
+        {
+          "canonical": "Violet Evergarden: Eternity and the Auto Memory Doll",
+          "aliases": [
+            "auto",
+            "autom",
+            "automatiques",
+            "automem",
+            "band",
+            "boneca",
+            "doll",
+            "eien",
+            "eternidad",
+            "eternidade",
+            "eternity",
+            "freundschaft",
+            "gaiden",
+            "jidou",
+            "memory",
+            "ningyou",
+            "nost",
+            "panenka",
+            "poup",
+            "recuerdos",
+            "shuki",
+            "souvenirs",
+            "ternit",
+            "ticos",
+            "violet evergarden",
+            "violet evergarden eternity and the auto memory doll",
+            "violet evergarden gaiden eien to jidou shuki ningyou",
+            "violet evergarden gaiden eternidade e a boneca de automem ria",
+            "violet evergarden gaiden la eternidad y la mu eca de recuerdos autom ticos",
+            "violet evergarden ternit et la poup e de souvenirs automatiques",
+            "violet evergarden und das band der freundschaft",
+            "violet evergarden v nost a p c panenka"
+          ],
+          "favourites": 3386,
+          "rank": "A"
+        },
+        {
+          "canonical": "Sound! Euphonium 2",
+          "aliases": [
+            "hibike euphonium 2",
+            "r sonne euphonium 2",
+            "sound euphonium 2"
+          ],
+          "favourites": 3337,
+          "rank": "A"
+        },
+        {
+          "canonical": "K-ON!: The Movie",
+          "aliases": [
+            "eiga",
+            "eiga k on",
+            "film k on",
+            "k on",
+            "k on movie",
+            "k on the movie",
+            "keion movie"
+          ],
+          "favourites": 2784,
+          "rank": "A"
+        },
+        {
+          "canonical": "Tamako -love story-",
+          "aliases": [
+            "mi osna opowie tamako",
+            "opowie",
+            "osna",
+            "tamako",
+            "tamako love story"
+          ],
+          "favourites": 2707,
+          "rank": "S"
+        },
+        {
+          "canonical": "Love, Chunibyo & Other Delusions - Heart Throb -",
+          "aliases": [
+            "chuunibyou demo koi ga shitai 2",
+            "chuunibyou demo koi ga shitai ren",
+            "heart",
+            "love chunibyo other delusions heart throb",
+            "mi o gimbaza i kosmiczna faza porywy serca",
+            "porywy",
+            "serca",
+            "throb"
+          ],
+          "favourites": 2508,
+          "rank": "S"
+        },
+        {
+          "canonical": "Sound! Euphonium 3",
+          "aliases": [
+            "3",
+            "hibike euphonium 3",
+            "hibike euphonium kumiko 3 nensei hen",
+            "kumiko",
+            "nensei",
+            "r sonne euphonium",
+            "sound euphonium 3"
+          ],
+          "favourites": 2455,
+          "rank": "S"
+        }
+      ]
+    },
+    {
+      "id": "studio-ghibli",
+      "prompt": "Name a Studio Ghibli film",
+      "answers": [
+        {
+          "canonical": "Howl‘s Moving Castle",
+          "aliases": [
+            "a v ndorl palota",
+            "ambulant",
+            "ambulante",
+            "andante",
+            "animado",
+            "das wandelnde schloss",
+            "det levande slottet",
+            "det levende slottet",
+            "el castillo ambulante",
+            "el increible castillo vagabundo",
+            "errante",
+            "hauru",
+            "hauru no ugoku shiro",
+            "hinn",
+            "hinn kviki kastali howls",
+            "howl",
+            "howl no ugoku shiro",
+            "howl s moving castle",
+            "howls",
+            "il castello errante di howl",
+            "increible",
+            "kastali",
+            "kviki",
+            "le ch teau ambulant",
+            "levande",
+            "levende",
+            "moving",
+            "ndorl",
+            "o castelo andante",
+            "o castelo animado",
+            "ruchomy",
+            "ruchomy zamek hauru",
+            "ugoku",
+            "vagabundo",
+            "wandelnde",
+            "y r yen ato"
+          ],
+          "favourites": 23088,
+          "rank": "E"
+        },
+        {
+          "canonical": "Spirited Away",
+          "aliases": [
+            "a viagem de chihiro",
+            "away",
+            "c l toria lui chihiro",
+            "chihiro",
+            "chihiro ilmmiid gaskkas",
+            "chihiro og heksene",
+            "chihiro og l gin",
+            "chihiro szellemorsz gban",
+            "chihiros",
+            "chihiros reise ins zauberland",
+            "citt",
+            "el viaje de chihiro",
+            "gaskkas",
+            "gban",
+            "heksene",
+            "henkien",
+            "henkien k tkem",
+            "ilmmiid",
+            "incantata",
+            "kamikakushi",
+            "krainie",
+            "la citt incantata",
+            "le voyage de chihiro",
+            "reise",
+            "ruhlar",
+            "ruhlar n ka",
+            "sen to chihiro no kamikakushi",
+            "spirited",
+            "spirited away",
+            "spirited away w krainie bog w",
+            "szellemorsz",
+            "tkem",
+            "toria",
+            "vaimudest",
+            "vaimudest viidud",
+            "viagem",
+            "viaje",
+            "viidud",
+            "voyage",
+            "zauberland"
+          ],
+          "favourites": 22995,
+          "rank": "E"
+        },
+        {
+          "canonical": "Princess Mononoke",
+          "aliases": [
+            "a princesa mononoke",
+            "ksi niczka mononoke",
+            "la princesa mononoke",
+            "mononok",
+            "mononoke",
+            "mononoke hime",
+            "mononoke prinsessa",
+            "prenses",
+            "prenses mononoke",
+            "princesa mononoke",
+            "princess mononoke",
+            "princesse mononok",
+            "principessa mononoke",
+            "prinsessa",
+            "prinsessan mononoke",
+            "prinsesse mononoke",
+            "prinzessin mononoke"
+          ],
+          "favourites": 15108,
+          "rank": "D"
+        },
+        {
+          "canonical": "My Neighbor Totoro",
+          "aliases": [
+            "amigo",
+            "granne",
+            "granninn",
+            "il mio vicino totoro",
+            "kom um totoro",
+            "m j s siad totoro",
+            "magiska",
+            "magiska ventyr med totoro",
+            "mein",
+            "mein nachbar totoro",
+            "meu amigo totoro",
+            "mi vecino totoro",
+            "min granne totoro",
+            "min nabo totoro",
+            "minn",
+            "mon voisin totoro",
+            "my neighbor totoro",
+            "my neighbour totoro",
+            "n granninn minn totoro",
+            "naapurini",
+            "naapurini totoro",
+            "nabo",
+            "nachbar",
+            "neighbor",
+            "neighbour",
+            "siad",
+            "titka",
+            "tonari no totoro",
+            "totoro",
+            "totoro a var zserd titka",
+            "vecino",
+            "vecinul",
+            "vecinul totoro",
+            "ventyr",
+            "vicino",
+            "voisin",
+            "zserd"
+          ],
+          "favourites": 8879,
+          "rank": "D"
+        },
+        {
+          "canonical": "Kiki's Delivery Service",
+          "aliases": [
+            "aprendiz",
+            "budservice",
+            "consegne",
+            "d ch v giao h ng c a ph th y kiki",
+            "delivery",
+            "domicilio",
+            "entregas",
+            "express",
+            "expressbud",
+            "feiticeira",
+            "giao",
+            "hettipalvelu",
+            "kiki",
+            "kiki a aprendiz de feiticeira",
+            "kiki consegne a domicilio",
+            "kiki entregas a domicilio",
+            "kiki la petite sorci re",
+            "kikin",
+            "kikin l hettipalvelu",
+            "kikis",
+            "kikis budservice",
+            "kikis delivery service",
+            "kikis expressbud",
+            "kikis kleiner lieferservice",
+            "kleiner",
+            "lieferservice",
+            "majo no takkyuubin",
+            "majotaku",
+            "nicky",
+            "nicky la aprendiz de bruja",
+            "nusta",
+            "o servi o de entregas da kiki",
+            "petite",
+            "poczta",
+            "podniebna",
+            "podniebna poczta kiki",
+            "sendi",
+            "sendi j nusta kiki",
+            "servi",
+            "service",
+            "takkyuubin",
+            "witchs",
+            "witchs express delivery"
+          ],
+          "favourites": 7639,
+          "rank": "D"
+        },
+        {
+          "canonical": "Grave of the Fireflies",
+          "aliases": [
+            "delle",
+            "die letzten gl hw rmchen",
+            "eldflugornas",
+            "eldflugornas grav",
+            "fireflies",
+            "grav",
+            "grave",
+            "grave of the fireflies",
+            "grobowiec",
+            "grobowiec wietlik w",
+            "haka",
+            "hotaru",
+            "hotaru no haka",
+            "ildfluens",
+            "ildfluens grav",
+            "la tomba delle lucciole",
+            "la tumba de las luci rnagas",
+            "le tombeau des lucioles",
+            "letzten",
+            "lucciole",
+            "luci",
+            "lucioles",
+            "mulo",
+            "nosbogarak",
+            "o t mulo dos pirilampos",
+            "o t mulo dos vagalumes",
+            "pirilampos",
+            "rmchen",
+            "rnagas",
+            "szentj",
+            "szentj nosbogarak s rja",
+            "tomba",
+            "tombeau",
+            "tombstone",
+            "tombstone for fireflies",
+            "tumba",
+            "una tomba per le lucciole",
+            "vagalumes",
+            "wietlik"
+          ],
+          "favourites": 7263,
+          "rank": "D"
+        },
+        {
+          "canonical": "Ponyo",
+          "aliases": [
+            "abenteuer",
+            "acantilado",
+            "amizade",
+            "cliff",
+            "falaise",
+            "gake",
+            "gake no ue no ponyo",
+            "havet",
+            "klippan",
+            "klippen",
+            "meer",
+            "ponyo",
+            "ponyo das gro e abenteuer am meer",
+            "ponyo en el acantilado",
+            "ponyo on the cliff by the sea",
+            "ponyo p klippan vid havet",
+            "ponyo p klippen ved havet",
+            "ponyo rantakalliolla",
+            "ponyo sulla scogliera",
+            "ponyo sur la falaise",
+            "ponyo uma amizade que veio do mar",
+            "ponyo vi sj varklettana",
+            "rantakalliolla",
+            "scogliera",
+            "sulla",
+            "varklettana",
+            "veio"
+          ],
+          "favourites": 6830,
+          "rank": "C"
+        },
+        {
+          "canonical": "Whisper of the Heart",
+          "aliases": [
+            "carefully",
+            "cora",
+            "coraz",
+            "cuore",
+            "ghibli",
+            "ghibli movie 10",
+            "heart",
+            "herzens",
+            "i sospiri del mio cuore",
+            "if you listen carefully",
+            "kuiskaus",
+            "listen",
+            "loreille",
+            "lyssnar",
+            "mimi",
+            "mimi wo sumaseba",
+            "murmuris",
+            "murmuris del cor",
+            "noga",
+            "om du lyssnar noga",
+            "serca",
+            "si tu tends loreille",
+            "sospiri",
+            "stimme",
+            "stimme des herzens",
+            "sumaseba",
+            "sussurri",
+            "sussurri del cuore",
+            "sussurros",
+            "sussurros do cora o",
+            "susurros",
+            "susurros del coraz n",
+            "syd men kuiskaus",
+            "szept",
+            "szept serca",
+            "tends",
+            "whisper",
+            "whisper of the heart"
+          ],
+          "favourites": 5317,
+          "rank": "C"
+        },
+        {
+          "canonical": "Castle in the Sky",
+          "aliases": [
+            "castello nel cielo",
+            "castle in the sky",
+            "ciel",
+            "cielo",
+            "dans",
+            "das schloss im himmel",
+            "el castillo en el cielo",
+            "g kteki kale",
+            "gandi",
+            "himlen",
+            "himmel",
+            "himmelslottet",
+            "kale",
+            "kastalinn",
+            "kteki",
+            "laputa",
+            "laputa az gi palota",
+            "laputa castello nel cielo",
+            "laputa flj gandi kastalinn",
+            "laputa himmelslottet",
+            "laputa podniebny zamek",
+            "laputa slottet i himlen",
+            "laputa z mek v oblac ch",
+            "le ch teau dans le ciel",
+            "o castelo no c u",
+            "oblac",
+            "podniebny",
+            "rapyuta",
+            "tenkuu",
+            "tenkuu no shiro laputa",
+            "tenkuu no shiro rapyuta"
+          ],
+          "favourites": 4269,
+          "rank": "C"
+        },
+        {
+          "canonical": "The Wind Rises",
+          "aliases": [
+            "alza",
+            "det bl ser upp en vind",
+            "el viento se levanta",
+            "hebt",
+            "kaze",
+            "kaze tachinu",
+            "le vent se l ve",
+            "levanta",
+            "rises",
+            "si alza il vento",
+            "sich",
+            "stiger",
+            "sz l t mad",
+            "tachinu",
+            "the wind rises",
+            "vent",
+            "vento",
+            "vidas",
+            "vidas ao vento",
+            "viento",
+            "vind",
+            "vinden",
+            "vinden stiger",
+            "vindurinn",
+            "vindurinn r s",
+            "wiatr",
+            "wie der wind sich hebt",
+            "wind",
+            "zrywa",
+            "zrywa si wiatr"
+          ],
+          "favourites": 4108,
+          "rank": "C"
+        },
+        {
+          "canonical": "The Tale of The Princess Kaguya",
+          "aliases": [
+            "conte",
+            "conto",
+            "cuento",
+            "della",
+            "die legende der prinzessin kaguya",
+            "el cuento de la princesa kaguya",
+            "fortellingen",
+            "fortellingen om prinsesse kaguya",
+            "kaguya",
+            "kaguya hime no monogatari",
+            "kaguyahime",
+            "kaguyahime no monogatari",
+            "ksi niczka kaguya",
+            "la leyenda de la princesa kaguya",
+            "la storia della principessa splendente",
+            "le conte de la princesse kaguya",
+            "legende",
+            "leyenda",
+            "monogatari",
+            "o conto da princesa kaguya",
+            "princess kaguya story",
+            "sagan",
+            "sagan om prinsessan kaguya",
+            "splendente",
+            "storia",
+            "tale",
+            "the tale of the princess kaguya"
+          ],
+          "favourites": 3179,
+          "rank": "B"
+        },
+        {
+          "canonical": "When Marnie Was There",
+          "aliases": [
+            "as mem rias de marnie",
+            "cera",
+            "el recuerdo de marnie",
+            "erinnerungen",
+            "erinnerungen an marnie",
+            "marnie",
+            "marnie min hemmelige venninne",
+            "marnie przyjaci ka ze sn w",
+            "n r marnie var d r",
+            "omoide no marnie",
+            "przyjaci",
+            "quando",
+            "quando cera marnie",
+            "recuerdo",
+            "souvenirs de marnie",
+            "there",
+            "venninne",
+            "when",
+            "when marnie was there"
+          ],
+          "favourites": 2586,
+          "rank": "B"
+        },
+        {
+          "canonical": "Porco Rosso",
+          "aliases": [
+            "atny",
+            "buta",
+            "flygande",
+            "flyvende",
+            "kurenai",
+            "kurenai no buta",
+            "ltimo",
+            "ntico",
+            "oppdrag",
+            "p flygande uppdrag",
+            "p flyvende oppdrag",
+            "pilot",
+            "porco",
+            "porco rosso",
+            "porco rosso o ltimo her i rom ntico",
+            "punainen",
+            "punainen sika",
+            "rosso",
+            "scarlet",
+            "sika",
+            "szkar",
+            "szkar atny pilot",
+            "the scarlet pig",
+            "uppdrag"
+          ],
+          "favourites": 2583,
+          "rank": "B"
+        },
+        {
+          "canonical": "The Secret World of Arrietty",
+          "aliases": [
+            "arriettas",
+            "arriettas hemmelige verden",
+            "arrietti",
+            "arrietty",
+            "arrietty die wundersame welt der borger",
+            "arrietty il mondo segreto sotto il pavimento",
+            "arrietty le petit monde des chapardeurs",
+            "arrietty y el mundo de los diminutos",
+            "borger",
+            "borrower",
+            "chapardeurs",
+            "diminutos",
+            "karigurashi",
+            "karigurashi no arrietti",
+            "karigurashi no arrietty",
+            "l naren arrietty",
+            "monde",
+            "mondo",
+            "mundo",
+            "naren",
+            "o mundo dos pequeninos",
+            "pavimento",
+            "pequeninos",
+            "petit",
+            "secret",
+            "segreto",
+            "sotto",
+            "tajemniczy",
+            "tajemniczy wiat arrietty",
+            "the borrower arrietty",
+            "the secret world of arrietty",
+            "verden",
+            "welt",
+            "wiat",
+            "wundersame"
+          ],
+          "favourites": 2475,
+          "rank": "B"
+        },
+        {
+          "canonical": "The Cat Returns",
+          "aliases": [
+            "chats",
+            "das k nigreich der katzen",
+            "gatos",
+            "gatto",
+            "haru",
+            "haru en el reino de los gatos",
+            "katteprinsen",
+            "katternas",
+            "katternas rike",
+            "katzen",
+            "kissojen",
+            "kissojen valtakunta",
+            "kota",
+            "la ricompensa del gatto",
+            "le royaume des chats",
+            "narzeczona",
+            "narzeczona dla kota",
+            "neko",
+            "neko no ongaeshi",
+            "nigreich",
+            "o reino dos gatos",
+            "ongaeshi",
+            "reino",
+            "returns",
+            "ricompensa",
+            "rike",
+            "royaume",
+            "the cat returns",
+            "valtakunta"
+          ],
+          "favourites": 1867,
+          "rank": "B"
+        },
+        {
+          "canonical": "The Boy and the Heron",
+          "aliases": [
+            "ch opiec i czapla",
+            "chico",
+            "czapla",
+            "der junge und der reiher",
+            "drengen",
+            "drengen og hejren",
+            "el chico y la garza",
+            "el ni o y la garza",
+            "garza",
+            "gern",
+            "gutten",
+            "gutten og hegren",
+            "haikara",
+            "hegren",
+            "hejren",
+            "heron",
+            "how do you live",
+            "ikiru",
+            "il ragazzo e lairone",
+            "junge",
+            "kimitachi",
+            "kimitachi wa dou ikiru ka",
+            "lairone",
+            "le gar on et le h ron",
+            "live",
+            "menino",
+            "o menino e a gar a",
+            "opiec",
+            "poika",
+            "poika ja haikara",
+            "pojken",
+            "pojken och h gern",
+            "ragazzo",
+            "reiher",
+            "the boy and the heron"
+          ],
+          "favourites": 1664,
+          "rank": "A"
+        },
+        {
+          "canonical": "From Up on Poppy Hill",
+          "aliases": [
+            "a colina das papoilas",
+            "amapolas",
+            "colina",
+            "collina",
+            "colline",
+            "coquelicot",
+            "coquelicot zaka kara",
+            "coquelicots",
+            "da colina kokuriko",
+            "der mohnblumenberg",
+            "from up on poppy hill",
+            "hill",
+            "kara",
+            "kokuriko",
+            "kokuriko saka kara",
+            "kokuriko zaka kara",
+            "la colina de las amapolas",
+            "la collina dei papaveri",
+            "la colline aux coquelicots",
+            "m te p valmue sen",
+            "makowe",
+            "makowe wzg rze",
+            "mohnblumenberg",
+            "papaveri",
+            "papoilas",
+            "poppy",
+            "saka",
+            "uppe",
+            "uppe p vallmokullen",
+            "vallmokullen",
+            "valmue",
+            "zaka"
+          ],
+          "favourites": 1446,
+          "rank": "A"
+        },
+        {
+          "canonical": "Only Yesterday",
+          "aliases": [
+            "ayer",
+            "d n gibi",
+            "dagen",
+            "dagen i g r",
+            "drops",
+            "falling",
+            "gibi",
+            "goutte",
+            "like",
+            "marze",
+            "mem rias de ontem",
+            "memories",
+            "memories like falling rain drops",
+            "memories like falling teardrops",
+            "minder",
+            "minder fra i g r",
+            "minnen",
+            "minnen av ig r",
+            "omoide poro poro",
+            "only",
+            "only yesterday",
+            "ontem",
+            "pioggia",
+            "pioggia di ricordi",
+            "poro",
+            "powr",
+            "powr t do marze",
+            "rain",
+            "recuerdos",
+            "recuerdos del ayer",
+            "ricordi",
+            "souvenirs goutte goutte",
+            "teardrops",
+            "yesterday"
+          ],
+          "favourites": 1409,
+          "rank": "A"
+        },
+        {
+          "canonical": "Tales from Earthsea",
+          "aliases": [
+            "chroniken",
+            "contes",
+            "contos",
+            "contos de terramar",
+            "cuentos",
+            "cuentos de terramar",
+            "die chroniken von erdsee",
+            "earthsea",
+            "erdsee",
+            "ged senki",
+            "gedo",
+            "gedo senki",
+            "geds",
+            "geds war chronicles",
+            "i racconti di terramare",
+            "jordsj",
+            "jordsj kr nikene",
+            "legender",
+            "legender fr n v rlden",
+            "les contes de terremer",
+            "nikene",
+            "opowie",
+            "opowie ci z ziemiomorza",
+            "racconti",
+            "rlden",
+            "senki",
+            "tales",
+            "tales from earthsea",
+            "tales of ged",
+            "terramar",
+            "terramare",
+            "terremer",
+            "ziemiomorza"
+          ],
+          "favourites": 493,
+          "rank": "A"
+        },
+        {
+          "canonical": "Pom Poko",
+          "aliases": [
+            "batalha",
+            "gassen",
+            "grande",
+            "guaxinins",
+            "heisei",
+            "heisei tanuki gassen ponpoko",
+            "natarciu",
+            "poko",
+            "pom poko",
+            "pompoko",
+            "pompoko a grande batalha dos guaxinins",
+            "ponpoko",
+            "szopy",
+            "szopy w natarciu",
+            "tanuki"
+          ],
+          "favourites": 468,
+          "rank": "A"
+        },
+        {
+          "canonical": "My Neighbors the Yamadas",
+          "aliases": [
+            "grannar",
+            "hoohokekyo",
+            "hoohokekyo tonari no yamada kun",
+            "houhokekyo",
+            "houhokekyo tonari no yamada kun",
+            "i miei vicini yamada",
+            "meine",
+            "meine nachbarn die yamadas",
+            "miei",
+            "mina",
+            "mina grannar yamadas",
+            "mine",
+            "mine naboer yamada",
+            "mis vecinos los yamada",
+            "my neighbors the yamadas",
+            "naboer",
+            "nachbarn",
+            "neighbors",
+            "rodzinka",
+            "rodzinka yamad w",
+            "vecinos",
+            "vicini",
+            "yamad",
+            "yamada",
+            "yamadas"
+          ],
+          "favourites": 220,
+          "rank": "S"
+        },
+        {
+          "canonical": "Mei and the Baby Cat Bus",
+          "aliases": [
+            "baby",
+            "kitten",
+            "koneko",
+            "konekobasu",
+            "mei and the baby cat bus",
+            "mei and the kitten bus",
+            "mei to koneko bus",
+            "mei to konekobasu"
+          ],
+          "favourites": 74,
+          "rank": "S"
+        },
+        {
+          "canonical": "Earwig and the Witch",
+          "aliases": [
+            "aya and the witch",
+            "aya et la sorci re",
+            "aya och h xan",
+            "aya og heksen",
+            "aya to majo",
+            "czarownica",
+            "earwig",
+            "earwig and the witch",
+            "earwig e la strega",
+            "earwig y la bruja",
+            "heksen",
+            "skorek",
+            "skorek i czarownica",
+            "strega",
+            "witch"
+          ],
+          "favourites": 67,
+          "rank": "S"
+        }
+      ]
+    },
+    {
+      "id": "studio-mappa",
+      "prompt": "Name an anime produced by MAPPA",
+      "answers": [
+        {
+          "canonical": "JUJUTSU KAISEN",
+          "aliases": [
+            "ch thu t h i chi n",
+            "fight",
+            "jjk",
+            "jujutsu kaisen",
+            "sorcery",
+            "sorcery fight"
+          ],
+          "favourites": 65097,
+          "rank": "E"
+        },
+        {
+          "canonical": "Chainsaw Man",
+          "aliases": [
+            "chainsaw man",
+            "csm",
+            "th s n qu"
+          ],
+          "favourites": 36942,
+          "rank": "E"
+        },
+        {
+          "canonical": "Attack on Titan Final Season",
+          "aliases": [
+            "4",
+            "aot",
+            "aot 4",
+            "attack on titan final season",
+            "attack on titan season 4",
+            "final season",
+            "lattacco dei giganti 4",
+            "lattacco dei giganti la stagione finale",
+            "lattaque des titans saison finale",
+            "shingeki no kyojin 4",
+            "shingeki no kyojin the final season",
+            "snk",
+            "snk 4",
+            "stagione"
+          ],
+          "favourites": 26653,
+          "rank": "D"
+        },
+        {
+          "canonical": "JUJUTSU KAISEN Season 2",
+          "aliases": [
+            "2",
+            "death",
+            "gyokusetsu",
+            "hidden",
+            "incident",
+            "inventory",
+            "jihen",
+            "jjk",
+            "jjk2",
+            "jujutsu kaisen 2nd season",
+            "jujutsu kaisen hidden inventory premature death",
+            "jujutsu kaisen kaigyoku gyokusetsu shibuya jihen",
+            "jujutsu kaisen season 2",
+            "jujutsu kaisen shibuya incident",
+            "kaigyoku",
+            "premature",
+            "shibuya"
+          ],
+          "favourites": 23089,
+          "rank": "D"
+        },
+        {
+          "canonical": "Chainsaw Man – The Movie: Reze Arc",
+          "aliases": [
+            "arco",
+            "chainsaw man il film la storia di reze",
+            "chainsaw man la pel cula el arco de reze",
+            "chainsaw man o filme arco da reze",
+            "chainsaw man reze hen",
+            "chainsaw man the movie",
+            "chainsaw man the movie reze arc",
+            "csm reze hen",
+            "csm the movie reze arc",
+            "cula",
+            "filme",
+            "reze",
+            "storia"
+          ],
+          "favourites": 19733,
+          "rank": "D"
+        },
+        {
+          "canonical": "BANANA FISH",
+          "aliases": [
+            "banana",
+            "banana fish",
+            "fish"
+          ],
+          "favourites": 18378,
+          "rank": "D"
+        },
+        {
+          "canonical": "Dororo",
+          "aliases": [
+            "dororo"
+          ],
+          "favourites": 16196,
+          "rank": "C"
+        },
+        {
+          "canonical": "Attack on Titan Final Season Part 2",
+          "aliases": [
+            "2",
+            "4",
+            "aot",
+            "aot 4",
+            "attack on titan final season part 2",
+            "lattacco dei giganti 4 parte 2",
+            "lattaque des titans saison finale partie 2",
+            "part 2",
+            "parte",
+            "partie",
+            "shingeki no kyojin the final season 2022",
+            "shingeki no kyojin the final season part 2",
+            "snk",
+            "snk 4"
+          ],
+          "favourites": 15921,
+          "rank": "C"
+        },
+        {
+          "canonical": "Vinland Saga Season 2",
+          "aliases": [
+            "2",
+            "vinland",
+            "vinland saga season 2"
+          ],
+          "favourites": 15902,
+          "rank": "C"
+        },
+        {
+          "canonical": "JUJUTSU KAISEN 0",
+          "aliases": [
+            "0",
+            "jjk",
+            "jjk 0",
+            "jujutsu kaisen 0",
+            "jujutsu kaisen movie"
+          ],
+          "favourites": 12528,
+          "rank": "C"
+        },
+        {
+          "canonical": "Hell’s Paradise",
+          "aliases": [
+            "hells paradise",
+            "hells paradise jigokuraku",
+            "jigokuraku"
+          ],
+          "favourites": 12061,
+          "rank": "B"
+        },
+        {
+          "canonical": "Yuri!!! on ICE",
+          "aliases": [
+            "yuri",
+            "yuri on ice",
+            "yuuri",
+            "yuuri on ice"
+          ],
+          "favourites": 10413,
+          "rank": "B"
+        },
+        {
+          "canonical": "Terror in Resonance",
+          "aliases": [
+            "resonance",
+            "resonance in terror",
+            "terror",
+            "terror in resonance",
+            "terror in tokyo",
+            "terrory",
+            "tokyo",
+            "zagadkowi",
+            "zagadkowi terrory ci",
+            "zankyou",
+            "zankyou no terror"
+          ],
+          "favourites": 10242,
+          "rank": "B"
+        },
+        {
+          "canonical": "JUJUTSU KAISEN Season 3: The Culling Game Part 1",
+          "aliases": [
+            "1",
+            "3",
+            "culling",
+            "game",
+            "jjk",
+            "jjk3",
+            "jujutsu kaisen 3rd season",
+            "jujutsu kaisen season 3",
+            "jujutsu kaisen season 3 the culling game part 1",
+            "jujutsu kaisen shimetsu kaiyuu zenpen",
+            "kaiyuu",
+            "shimetsu",
+            "zenpen"
+          ],
+          "favourites": 9584,
+          "rank": "B"
+        },
+        {
+          "canonical": "Kakegurui",
+          "aliases": [
+            "compulsive",
+            "gambler",
+            "gambling",
+            "gambling school",
+            "kakegurui",
+            "kakegurui compulsive gambler",
+            "kakegurui das leben ist ein spiel",
+            "leben",
+            "spiel"
+          ],
+          "favourites": 8892,
+          "rank": "B"
+        },
+        {
+          "canonical": "Dorohedoro",
+          "aliases": [
+            "dorohedoro"
+          ],
+          "favourites": 8176,
+          "rank": "A"
+        },
+        {
+          "canonical": "The God of High School",
+          "aliases": [
+            "goh",
+            "high",
+            "the god of high school"
+          ],
+          "favourites": 5840,
+          "rank": "A"
+        },
+        {
+          "canonical": "Hell’s Paradise Season 2",
+          "aliases": [
+            "hells paradise jigokuraku season 2",
+            "hells paradise season 2",
+            "jigokuraku 2nd season"
+          ],
+          "favourites": 4131,
+          "rank": "A"
+        },
+        {
+          "canonical": "Campfire Cooking in Another World with my Absurd Skill",
+          "aliases": [
+            "absurd",
+            "achats",
+            "adventure",
+            "another",
+            "campfire",
+            "campfire cooking in another world with my absurd skill",
+            "cooking",
+            "dengan",
+            "display",
+            "dunia",
+            "gourmet",
+            "gourmet adventure of legendary tamer",
+            "hero skill achats en ligne",
+            "hourou",
+            "incredible",
+            "isekai",
+            "lain",
+            "legendary",
+            "ligne",
+            "memasak",
+            "mengembara",
+            "mengembara dan memasak di dunia lain dengan skil yang absurd",
+            "meshi",
+            "outrageous",
+            "powers",
+            "regarding",
+            "regarding the display of an outrageous skill which has incredible powers",
+            "skil",
+            "skill",
+            "tamer",
+            "tondemo",
+            "tondemo skill de isekai hourou meshi",
+            "which",
+            "yang"
+          ],
+          "favourites": 3733,
+          "rank": "A"
+        },
+        {
+          "canonical": "takt op.Destiny",
+          "aliases": [
+            "destiny",
+            "takt",
+            "takt op destiny"
+          ],
+          "favourites": 3177,
+          "rank": "A"
+        },
+        {
+          "canonical": "ZOMBIE LAND SAGA",
+          "aliases": [
+            "land",
+            "zombie",
+            "zombie land saga",
+            "zombieland",
+            "zombieland saga"
+          ],
+          "favourites": 3171,
+          "rank": "S"
+        },
+        {
+          "canonical": "Kids on the Slope",
+          "aliases": [
+            "apollo",
+            "apollo on the slope",
+            "apollon",
+            "aporon",
+            "kids",
+            "kids on the slope",
+            "sakamichi",
+            "sakamichi no apollon",
+            "sakamichi no aporon",
+            "slope"
+          ],
+          "favourites": 3051,
+          "rank": "S"
+        },
+        {
+          "canonical": "INUYASHIKI LAST HERO",
+          "aliases": [
+            "inuyashiki",
+            "inuyashiki last hero",
+            "last"
+          ],
+          "favourites": 2915,
+          "rank": "S"
+        }
+      ]
+    },
+    {
+      "id": "studio-ufotable",
+      "prompt": "Name an anime produced by ufotable",
+      "answers": [
+        {
+          "canonical": "Demon Slayer: Kimetsu no Yaiba",
+          "aliases": [
+            "blis",
+            "bonds",
+            "demon slayer",
+            "demon slayer kimetsu no yaiba",
+            "demon slayer kimetsu no yaiba bonds of siblings",
+            "guardians de la nit kimetsu no yaiba",
+            "i blis keser",
+            "keser",
+            "kimetsu no yaiba",
+            "kimetsu no yaiba kyoudai no kizuna",
+            "kizuna",
+            "kny",
+            "kyoudai",
+            "miecz zab jcy demon w kimetsu no yaiba",
+            "siblings",
+            "zabij",
+            "zabij k d mon"
+          ],
+          "favourites": 55186,
+          "rank": "E"
+        },
+        {
+          "canonical": "Demon Slayer: Kimetsu no Yaiba Entertainment District Arc",
+          "aliases": [
+            "2",
+            "demon slayer",
+            "demon slayer kimetsu no yaiba entertainment district arc",
+            "demon slayer kimetsu no yaiba le quartier des plaisirs",
+            "district",
+            "dzielnica",
+            "entertainment",
+            "kimetsu no yaiba yuukaku hen",
+            "kny 2",
+            "miecz zab jcy demon w kimetsu no yaiba dzielnica uciech",
+            "plaisirs",
+            "quartier",
+            "uciech",
+            "yuukaku"
+          ],
+          "favourites": 17236,
+          "rank": "E"
+        },
+        {
+          "canonical": "Demon Slayer -Kimetsu no Yaiba- The Movie: Mugen Train",
+          "aliases": [
+            "demon slayer il treno mugen",
+            "demon slayer kimetsu no yaiba le film le train de linfini",
+            "demon slayer kimetsu no yaiba the movie",
+            "demon slayer kimetsu no yaiba the movie mugen train",
+            "demon slayer mugen treni",
+            "els guardians de la nit el tren infinit",
+            "guardianes",
+            "guardianes de la noche tren infinito",
+            "infinit",
+            "kimetsu no yaiba",
+            "kimetsu no yaiba mugen ressha hen",
+            "kny movie",
+            "noche",
+            "tren",
+            "treni",
+            "treno"
+          ],
+          "favourites": 13670,
+          "rank": "D"
+        },
+        {
+          "canonical": "Fate/Zero",
+          "aliases": [
+            "f z",
+            "fate zero"
+          ],
+          "favourites": 12327,
+          "rank": "D"
+        },
+        {
+          "canonical": "Demon Slayer: Kimetsu no Yaiba Swordsmith Village Arc",
+          "aliases": [
+            "3",
+            "atnerzy",
+            "demon slayer",
+            "demon slayer kimetsu no yaiba le village des forgerons",
+            "demon slayer kimetsu no yaiba swordsmith village arc",
+            "forgerons",
+            "katanakaji",
+            "kimetsu no yaiba",
+            "kimetsu no yaiba katanakaji no sato hen",
+            "kny 3",
+            "miecz zab jcy demon w kimetsu no yaiba wioska p atnerzy",
+            "sato",
+            "swordsmith",
+            "village",
+            "wioska"
+          ],
+          "favourites": 9847,
+          "rank": "D"
+        },
+        {
+          "canonical": "Fate/Zero Season 2",
+          "aliases": [
+            "2",
+            "2nd",
+            "f z",
+            "fate zero 2nd season",
+            "fate zero season 2"
+          ],
+          "favourites": 9698,
+          "rank": "D"
+        },
+        {
+          "canonical": "Fate/stay night: Unlimited Blade Works",
+          "aliases": [
+            "fate stay night",
+            "fate stay night unlimited blade works",
+            "fate ubw",
+            "unlimited blade works"
+          ],
+          "favourites": 8790,
+          "rank": "C"
+        },
+        {
+          "canonical": "Demon Slayer: Kimetsu no Yaiba Mugen Train Arc",
+          "aliases": [
+            "czony",
+            "demon slayer",
+            "demon slayer kimetsu no yaiba le train de linfini",
+            "demon slayer kimetsu no yaiba mugen train arc",
+            "demon slayer kimetsu no yaiba season 2",
+            "kimetsu no yaiba mugen ressha hen tv",
+            "kny 2",
+            "miecz zab jcy demon w kimetsu no yaiba niesko czony poci g",
+            "niesko",
+            "poci",
+            "tv"
+          ],
+          "favourites": 7350,
+          "rank": "C"
+        },
+        {
+          "canonical": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
+          "aliases": [
+            "akaza",
+            "castelo",
+            "castle",
+            "demon slayer",
+            "demon slayer kimetsu no yaiba castelo infinito",
+            "demon slayer kimetsu no yaiba infinity castle",
+            "demon slayer kimetsu no yaiba la forteresse infinie",
+            "forteresse",
+            "infinie",
+            "infinity",
+            "kimetsu no yaiba mugenjou hen movie 1 akaza sairai",
+            "mugenjou",
+            "sairai"
+          ],
+          "favourites": 6609,
+          "rank": "C"
+        },
+        {
+          "canonical": "Demon Slayer: Kimetsu no Yaiba Hashira Training Arc",
+          "aliases": [
+            "demon slayer",
+            "demon slayer kimetsu no yaiba hashira training arc",
+            "demon slayer kimetsu no yaiba lentra nement des piliers",
+            "filar",
+            "geiko",
+            "hashira",
+            "kimetsu no yaiba hashira geiko hen",
+            "kny 4",
+            "lentra",
+            "miecz zab jcy demon w kimetsu no yaiba trening filar w",
+            "nement",
+            "piliers",
+            "training",
+            "trening"
+          ],
+          "favourites": 6296,
+          "rank": "C"
+        },
+        {
+          "canonical": "Fate/stay night: Unlimited Blade Works 2nd Season",
+          "aliases": [
+            "2",
+            "fate stay night",
+            "fate stay night unlimited blade works 2nd season",
+            "unlimited blade works 2nd"
+          ],
+          "favourites": 6289,
+          "rank": "C"
+        },
+        {
+          "canonical": "Fate/stay night [Heaven’s Feel] III. spring song",
+          "aliases": [
+            "3",
+            "fate hf iii",
+            "fate stay night heavens feel iii spring song",
+            "song",
+            "spring"
+          ],
+          "favourites": 6072,
+          "rank": "B"
+        },
+        {
+          "canonical": "Fate/stay night [Heaven's Feel] II. lost butterfly",
+          "aliases": [
+            "2",
+            "butterfly",
+            "fate hf ii",
+            "fate stay night heavens feel ii lost butterfly",
+            "lost"
+          ],
+          "favourites": 4031,
+          "rank": "B"
+        },
+        {
+          "canonical": "Fate/stay night [Heaven's Feel] I. presage flower",
+          "aliases": [
+            "fate hf",
+            "fate stay night heavens feel i presage flower",
+            "flower",
+            "presage"
+          ],
+          "favourites": 3166,
+          "rank": "B"
+        },
+        {
+          "canonical": "the Garden of sinners Chapter 5: Paradox Paradigm",
+          "aliases": [
+            "kara no kyoukai mujun rasen",
+            "mujun",
+            "paradigm",
+            "paradox",
+            "rasen",
+            "the garden of sinners chapter 5",
+            "the garden of sinners chapter 5 paradox paradigm"
+          ],
+          "favourites": 2502,
+          "rank": "B"
+        },
+        {
+          "canonical": "God Eater",
+          "aliases": [
+            "eater",
+            "god eater"
+          ],
+          "favourites": 1576,
+          "rank": "B"
+        },
+        {
+          "canonical": "the Garden of sinners Chapter 7: ……not nothing heart. (Murder Speculation Part B)",
+          "aliases": [
+            "kara no kyoukai satsujin kousatsu kou",
+            "the garden of sinners chapter 7",
+            "the garden of sinners chapter 7 not nothing heart murder speculation part b",
+            "the garden of sinners murder speculation part b not nothing heart"
+          ],
+          "favourites": 1528,
+          "rank": "B"
+        },
+        {
+          "canonical": "the Garden of sinners Chapter 1: Thanatos. (Overlooking View)",
+          "aliases": [
+            "fukan",
+            "fuukei",
+            "kara no kyoukai fukan fuukei",
+            "overlooking",
+            "thanatos",
+            "the garden of sinners chapter 1",
+            "the garden of sinners chapter 1 thanatos overlooking view",
+            "view"
+          ],
+          "favourites": 1507,
+          "rank": "A"
+        },
+        {
+          "canonical": "Today's Menu for the Emiya Family",
+          "aliases": [
+            "emiya",
+            "emiya san chi no kyou no gohan",
+            "family",
+            "gohan",
+            "kyou",
+            "menu",
+            "todays",
+            "todays menu for the emiya family"
+          ],
+          "favourites": 1028,
+          "rank": "A"
+        },
+        {
+          "canonical": "the Garden of sinners Chapter 3: ever cry, never life. (Remaining Sense of Pain)",
+          "aliases": [
+            "ever",
+            "kara no kyoukai tsuukaku zanryuu",
+            "life",
+            "never",
+            "pain",
+            "remaining",
+            "sense",
+            "the garden of sinners chapter 3",
+            "the garden of sinners chapter 3 ever cry never life remaining sense of pain",
+            "tsuukaku",
+            "zanryuu"
+          ],
+          "favourites": 695,
+          "rank": "A"
+        },
+        {
+          "canonical": "the Garden of sinners Chapter 8: The Final Chapter",
+          "aliases": [
+            "epilogue",
+            "final",
+            "kara no kyoukai shuushou",
+            "shuushou",
+            "the garden of sinners chapter 8",
+            "the garden of sinners chapter 8 the final chapter",
+            "the garden of sinners epilogue"
+          ],
+          "favourites": 657,
+          "rank": "A"
+        },
+        {
+          "canonical": "Tales of Zestiria the X",
+          "aliases": [
+            "cross",
+            "tales",
+            "tales of zestiria the cross",
+            "tales of zestiria the x",
+            "zestiria"
+          ],
+          "favourites": 643,
+          "rank": "A"
+        },
+        {
+          "canonical": "the Garden of sinners Chapter 2: …and nothing heart. (Murder Speculation Part A)",
+          "aliases": [
+            "kara no kyoukai satsujin kousatsu zen",
+            "the garden of sinners chapter 2",
+            "the garden of sinners chapter 2 and nothing heart murder speculation part a"
+          ],
+          "favourites": 584,
+          "rank": "S"
+        },
+        {
+          "canonical": "Witch on the Holy Night",
+          "aliases": [
+            "filme",
+            "holy",
+            "mahoutsukai",
+            "mahoutsukai no yoru",
+            "mahoyo",
+            "witch",
+            "witch on the holy night",
+            "witch on the holy night o filme",
+            "yoru"
+          ],
+          "favourites": 556,
+          "rank": "S"
+        },
+        {
+          "canonical": "the Garden of sinners Chapter 4: garan-no-dou. (The Hollow Shrine)",
+          "aliases": [
+            "garan",
+            "hollow",
+            "kara no kyoukai garan no dou",
+            "shrine",
+            "the garden of sinners chapter 4",
+            "the garden of sinners chapter 4 garan no dou the hollow shrine"
+          ],
+          "favourites": 465,
+          "rank": "S"
+        }
+      ]
+    },
+    {
+      "id": "chars-one-piece",
+      "prompt": "Name a character from One Piece",
+      "answers": [
+        {
+          "canonical": "Luffy Monkey",
+          "aliases": [
+            "hat",
+            "lucy",
+            "luffy",
+            "luffy monkey",
+            "luffyland",
+            "monkey",
+            "monkey d rufy",
+            "mugi",
+            "mugiwara",
+            "mugiwara no luffy",
+            "mugiwara ya",
+            "rubber",
+            "ruffy",
+            "rufy",
+            "straw",
+            "straw hat",
+            "straw hat luffy"
+          ],
+          "favourites": 36131,
+          "rank": "E"
+        },
+        {
+          "canonical": "Zoro Roronoa",
+          "aliases": [
+            "bushido",
+            "gari",
+            "head",
+            "kaizoku gari",
+            "lorenor",
+            "lorenor zorro",
+            "marimo",
+            "marimo head",
+            "moss",
+            "moss head",
+            "mr bushido",
+            "pirate hunter",
+            "roronoa",
+            "zolo",
+            "zoro",
+            "zoro roronoa",
+            "zorojuro",
+            "zorro"
+          ],
+          "favourites": 28935,
+          "rank": "E"
+        },
+        {
+          "canonical": "Sanji",
+          "aliases": [
+            "black",
+            "black leg",
+            "cook",
+            "curly",
+            "curly eyebrows",
+            "ero",
+            "ero cook",
+            "eyebrows",
+            "gorou",
+            "leg",
+            "love",
+            "love cook",
+            "mask",
+            "mr nosebleed",
+            "mr prince",
+            "nosebleed",
+            "o soba mask",
+            "prince",
+            "san gorou",
+            "sangoro",
+            "sanji",
+            "soba"
+          ],
+          "favourites": 15379,
+          "rank": "E"
+        },
+        {
+          "canonical": "Robin Nico",
+          "aliases": [
+            "akuma",
+            "akuma no ko",
+            "all",
+            "child",
+            "demon child",
+            "devil",
+            "devil child",
+            "light",
+            "light of the revolution",
+            "miss all sunday",
+            "ms sunday",
+            "nico",
+            "o robi",
+            "revolution",
+            "robi",
+            "robiland",
+            "robin",
+            "robin nico",
+            "sunday"
+          ],
+          "favourites": 14925,
+          "rank": "E"
+        },
+        {
+          "canonical": "Law Trafalgar",
+          "aliases": [
+            "dark doctor",
+            "death",
+            "doctor",
+            "gekai",
+            "law",
+            "law trafalgar",
+            "shi",
+            "shi no gekai",
+            "surgeon",
+            "surgeon of death",
+            "torao",
+            "trafal",
+            "trafal guy",
+            "trafalgar",
+            "traffy"
+          ],
+          "favourites": 10394,
+          "rank": "D"
+        },
+        {
+          "canonical": "Nami",
+          "aliases": [
+            "burglar",
+            "cat",
+            "cat burglar",
+            "dorobou",
+            "dorobou neko",
+            "nami",
+            "namiland",
+            "namizo",
+            "neko",
+            "o nami"
+          ],
+          "favourites": 10262,
+          "rank": "D"
+        },
+        {
+          "canonical": "Ace Portgas",
+          "aliases": [
+            "ace",
+            "ace portgas",
+            "fire",
+            "fire fist ace",
+            "portgas",
+            "portgaz",
+            "portgaz d ace",
+            "portgaz d trace",
+            "trace"
+          ],
+          "favourites": 9040,
+          "rank": "D"
+        },
+        {
+          "canonical": "Chopper Tony Tony",
+          "aliases": [
+            "candy",
+            "chobro",
+            "chopa",
+            "chopa emon",
+            "chopper",
+            "chopper tony tony",
+            "chopperemon",
+            "chopperman",
+            "cotton",
+            "cotton candy lover",
+            "dog",
+            "emon",
+            "lover",
+            "racoon",
+            "racoon dog",
+            "tanuki",
+            "tony"
+          ],
+          "favourites": 8784,
+          "rank": "D"
+        },
+        {
+          "canonical": "Usopp",
+          "aliases": [
+            "long",
+            "long nose",
+            "lysop",
+            "sogeking",
+            "usohachi",
+            "usoland",
+            "usopp"
+          ],
+          "favourites": 6709,
+          "rank": "D"
+        },
+        {
+          "canonical": "Shanks",
+          "aliases": [
+            "akagami",
+            "den",
+            "haired",
+            "red",
+            "red haired",
+            "shanks",
+            "shanks den r de"
+          ],
+          "favourites": 5866,
+          "rank": "D"
+        },
+        {
+          "canonical": "Brook",
+          "aliases": [
+            "bonekichi",
+            "boneland",
+            "bones",
+            "brook",
+            "dead",
+            "dead bones",
+            "honekichi",
+            "humming",
+            "humming brook",
+            "sama",
+            "satan",
+            "satan sama",
+            "skeleton",
+            "soul",
+            "soul king",
+            "starving",
+            "the starving skeleton"
+          ],
+          "favourites": 5100,
+          "rank": "D"
+        },
+        {
+          "canonical": "Hancock Boa",
+          "aliases": [
+            "boa",
+            "empress",
+            "hammock",
+            "hancock",
+            "hancock boa",
+            "hebihime",
+            "jotei",
+            "kaizoku jotei",
+            "pirate empress",
+            "snake",
+            "snake princess"
+          ],
+          "favourites": 4805,
+          "rank": "C"
+        },
+        {
+          "canonical": "Doflamingo Donquixote",
+          "aliases": [
+            "doffy",
+            "doflamingo",
+            "doflamingo donquixote",
+            "donquixote",
+            "heavenly",
+            "heavenly demon",
+            "joker"
+          ],
+          "favourites": 4331,
+          "rank": "C"
+        },
+        {
+          "canonical": "Newgate Edward",
+          "aliases": [
+            "closest",
+            "edward",
+            "newgate",
+            "newgate edward",
+            "one",
+            "piece",
+            "shirohige",
+            "strongest man in the world",
+            "the man closest to one piece",
+            "ward",
+            "ward newgate",
+            "whitebeard"
+          ],
+          "favourites": 4154,
+          "rank": "C"
+        },
+        {
+          "canonical": "Franky",
+          "aliases": [
+            "bakanky",
+            "cyborg",
+            "fraland",
+            "frankie",
+            "franky",
+            "franosuke",
+            "iron",
+            "iron man"
+          ],
+          "favourites": 4074,
+          "rank": "C"
+        },
+        {
+          "canonical": "Jinbe",
+          "aliases": [
+            "boss",
+            "boss jinbe",
+            "first",
+            "first son of the sea",
+            "jimbei",
+            "jinbe",
+            "jinbee",
+            "jinbei",
+            "kaikyou",
+            "kaikyou no jinbe",
+            "knight",
+            "knight of the sea",
+            "sea",
+            "son"
+          ],
+          "favourites": 2894,
+          "rank": "C"
+        },
+        {
+          "canonical": "Rosinante Donquixote",
+          "aliases": [
+            "cora",
+            "cora san",
+            "coraz",
+            "coraz n",
+            "corazon",
+            "donquixote",
+            "rosinante",
+            "rosinante donquixote",
+            "second",
+            "second corazon"
+          ],
+          "favourites": 2778,
+          "rank": "C"
+        },
+        {
+          "canonical": "Katakuri Charlotte",
+          "aliases": [
+            "charlotte",
+            "dogtooth",
+            "katakuri",
+            "katakuri charlotte"
+          ],
+          "favourites": 2600,
+          "rank": "C"
+        },
+        {
+          "canonical": "Sabo",
+          "aliases": [
+            "sabo"
+          ],
+          "favourites": 2417,
+          "rank": "C"
+        },
+        {
+          "canonical": "Dracule Mihawk",
+          "aliases": [
+            "dracule",
+            "dracule mihawk",
+            "eyes",
+            "hawk",
+            "hawk eyes",
+            "mihawk",
+            "strongest swordsman in the world",
+            "swordsman"
+          ],
+          "favourites": 2403,
+          "rank": "C"
+        },
+        {
+          "canonical": "Yamato",
+          "aliases": [
+            "yama",
+            "yama guy",
+            "yama o",
+            "yamato"
+          ],
+          "favourites": 2375,
+          "rank": "C"
+        },
+        {
+          "canonical": "Perona",
+          "aliases": [
+            "ghost",
+            "ghost princess",
+            "perona"
+          ],
+          "favourites": 2354,
+          "rank": "B"
+        },
+        {
+          "canonical": "Bentham",
+          "aliases": [
+            "bentham",
+            "bon",
+            "bon chan",
+            "bon clay",
+            "chan",
+            "clay",
+            "mr 2"
+          ],
+          "favourites": 2294,
+          "rank": "B"
+        },
+        {
+          "canonical": "Narrator",
+          "aliases": [
+            "ber",
+            "ber ttare",
+            "chuy",
+            "d ses",
+            "erz",
+            "erz hlperson",
+            "forteller",
+            "hlperson",
+            "katarite",
+            "narr",
+            "narr tor",
+            "narrador",
+            "narradora",
+            "narrate",
+            "narration",
+            "narrator",
+            "narratore",
+            "ng i d n chuy n",
+            "pripovjeda",
+            "rozpr",
+            "rozpr va",
+            "ses",
+            "tagapagsalaysay",
+            "tor",
+            "ttare",
+            "vypr",
+            "vypr v"
+          ],
+          "favourites": 2187,
+          "rank": "B"
+        },
+        {
+          "canonical": "Buggy",
+          "aliases": [
+            "baggy",
+            "big nose",
+            "buggy",
+            "buggy the genius jester",
+            "buggy the star clown",
+            "captain buggy",
+            "clown",
+            "genius",
+            "jester",
+            "star",
+            "the clown"
+          ],
+          "favourites": 2132,
+          "rank": "B"
+        },
+        {
+          "canonical": "Vivi Nefertari",
+          "aliases": [
+            "miss wednesday",
+            "nefeltari",
+            "nefeltari vivi",
+            "nefertari",
+            "vivi",
+            "vivi nefertari",
+            "wednesday"
+          ],
+          "favourites": 2014,
+          "rank": "B"
+        },
+        {
+          "canonical": "Crocodile",
+          "aliases": [
+            "crocoboy",
+            "crocodile",
+            "desert",
+            "desert king",
+            "mr 0",
+            "sir",
+            "sir crocodile"
+          ],
+          "favourites": 2000,
+          "rank": "B"
+        },
+        {
+          "canonical": "Kuzan",
+          "aliases": [
+            "aokiji",
+            "blue",
+            "kuzan",
+            "pheasant",
+            "the blue pheasant"
+          ],
+          "favourites": 1815,
+          "rank": "B"
+        },
+        {
+          "canonical": "Kuma Bartholomew",
+          "aliases": [
+            "bartholomew",
+            "kuma",
+            "kuma bartholomew",
+            "px 0",
+            "tyrant"
+          ],
+          "favourites": 1653,
+          "rank": "B"
+        },
+        {
+          "canonical": "Rayleigh Silvers",
+          "aliases": [
+            "dark king",
+            "rayleigh",
+            "rayleigh silvers",
+            "silvers"
+          ],
+          "favourites": 1486,
+          "rank": "B"
+        },
+        {
+          "canonical": "Garp",
+          "aliases": [
+            "garp",
+            "garp the fist",
+            "hero",
+            "hero of the marines",
+            "marines",
+            "the fist"
+          ],
+          "favourites": 1402,
+          "rank": "B"
+        },
+        {
+          "canonical": "Smoker",
+          "aliases": [
+            "kemurin",
+            "smo",
+            "smo san",
+            "smoker",
+            "smokey",
+            "white",
+            "white hunter"
+          ],
+          "favourites": 1391,
+          "rank": "B"
+        },
+        {
+          "canonical": "Roger Gold",
+          "aliases": [
+            "gold",
+            "kaizoku ou",
+            "king of the pirates",
+            "pirates",
+            "roger",
+            "roger gold"
+          ],
+          "favourites": 1380,
+          "rank": "B"
+        },
+        {
+          "canonical": "Oden Kouzuki",
+          "aliases": [
+            "idiot",
+            "idiot lord",
+            "kouzuki",
+            "kozuki",
+            "kozuki oden",
+            "lord",
+            "oden",
+            "oden kouzuki"
+          ],
+          "favourites": 1252,
+          "rank": "A"
+        },
+        {
+          "canonical": "Uta",
+          "aliases": [
+            "uta"
+          ],
+          "favourites": 1152,
+          "rank": "A"
+        },
+        {
+          "canonical": "Teach Marshall",
+          "aliases": [
+            "blackbeard",
+            "kurohige",
+            "marshall",
+            "teach",
+            "teach marshall"
+          ],
+          "favourites": 1037,
+          "rank": "A"
+        },
+        {
+          "canonical": "Marco",
+          "aliases": [
+            "fushichou",
+            "fushichou marco",
+            "marco",
+            "phoenix",
+            "phoenix marco"
+          ],
+          "favourites": 1037,
+          "rank": "A"
+        },
+        {
+          "canonical": "Kid Eustass",
+          "aliases": [
+            "captain",
+            "eustass",
+            "kid",
+            "kid eustass"
+          ],
+          "favourites": 1025,
+          "rank": "A"
+        },
+        {
+          "canonical": "Enel",
+          "aliases": [
+            "enel",
+            "eneru",
+            "god"
+          ],
+          "favourites": 857,
+          "rank": "A"
+        },
+        {
+          "canonical": "Bartolomeo",
+          "aliases": [
+            "bartolomeo",
+            "cannibal",
+            "hitokui",
+            "hitokui no bartolomeo",
+            "the cannibal"
+          ],
+          "favourites": 842,
+          "rank": "A"
+        },
+        {
+          "canonical": "Jewelry Bonney",
+          "aliases": [
+            "big eater",
+            "bonney",
+            "eater",
+            "glutton",
+            "jewelry",
+            "jewelry bonney",
+            "the glutton"
+          ],
+          "favourites": 786,
+          "rank": "A"
+        },
+        {
+          "canonical": "Isshou",
+          "aliases": [
+            "fujitora",
+            "isshou",
+            "tiger",
+            "wisteria",
+            "wisteria tiger"
+          ],
+          "favourites": 711,
+          "rank": "A"
+        },
+        {
+          "canonical": "Carrot",
+          "aliases": [
+            "carrot"
+          ],
+          "favourites": 708,
+          "rank": "A"
+        },
+        {
+          "canonical": "Borsalino",
+          "aliases": [
+            "borsalino",
+            "kizaru",
+            "the yellow monkey",
+            "yellow"
+          ],
+          "favourites": 706,
+          "rank": "S"
+        },
+        {
+          "canonical": "Koby",
+          "aliases": [
+            "coby",
+            "koby"
+          ],
+          "favourites": 690,
+          "rank": "S"
+        },
+        {
+          "canonical": "Reiju Vinsmoke",
+          "aliases": [
+            "pink",
+            "poison",
+            "poison pink",
+            "reiju",
+            "reiju vinsmoke",
+            "vinsmoke"
+          ],
+          "favourites": 648,
+          "rank": "S"
+        },
+        {
+          "canonical": "Dragon",
+          "aliases": [
+            "dragon"
+          ],
+          "favourites": 615,
+          "rank": "S"
+        },
+        {
+          "canonical": "Lucci Rob",
+          "aliases": [
+            "lucci",
+            "lucci rob",
+            "pigeon",
+            "pigeon guy",
+            "rob"
+          ],
+          "favourites": 610,
+          "rank": "S"
+        },
+        {
+          "canonical": "Kaidou",
+          "aliases": [
+            "beasts",
+            "creature",
+            "hundred",
+            "hundred beasts",
+            "kaidou",
+            "king of the beasts",
+            "the strongest creature",
+            "wise",
+            "wise king"
+          ],
+          "favourites": 520,
+          "rank": "S"
+        },
+        {
+          "canonical": "Bepo",
+          "aliases": [
+            "bepo"
+          ],
+          "favourites": 457,
+          "rank": "S"
+        }
+      ]
+    },
+    {
+      "id": "chars-naruto",
+      "prompt": "Name a character from Naruto",
+      "answers": [
+        {
+          "canonical": "Itachi Uchiha",
+          "aliases": [
+            "itachi",
+            "itachi of the sharingan",
+            "itachi uchiha",
+            "sharingan no itachi",
+            "uchiha"
+          ],
+          "favourites": 22118,
+          "rank": "E"
+        },
+        {
+          "canonical": "Kakashi Hatake",
+          "aliases": [
+            "copy",
+            "hatake",
+            "kakashi",
+            "kakashi hatake",
+            "kakashi of the sharingan",
+            "sukea",
+            "the copy ninja"
+          ],
+          "favourites": 21409,
+          "rank": "E"
+        },
+        {
+          "canonical": "Naruto Uzumaki",
+          "aliases": [
+            "fox",
+            "hyperactive",
+            "jinchuuriki",
+            "knucklehead",
+            "knucklehead ninja",
+            "naruto",
+            "naruto uzumaki",
+            "nine tails jinchuuriki",
+            "noisy",
+            "noisy ninja",
+            "number",
+            "number one hyperactive",
+            "number one unpredictable",
+            "off",
+            "one",
+            "show",
+            "tails",
+            "the show off",
+            "unpredictable",
+            "uzumaki"
+          ],
+          "favourites": 18963,
+          "rank": "E"
+        },
+        {
+          "canonical": "Sasuke Uchiha",
+          "aliases": [
+            "last",
+            "sasuke",
+            "sasuke of the sharingan",
+            "sasuke uchiha",
+            "survivor",
+            "the last uchiha",
+            "the uchiha survivor",
+            "uchiha"
+          ],
+          "favourites": 13598,
+          "rank": "E"
+        },
+        {
+          "canonical": "Shikamaru Nara",
+          "aliases": [
+            "nara",
+            "shikamaru",
+            "shikamaru nara"
+          ],
+          "favourites": 8685,
+          "rank": "D"
+        },
+        {
+          "canonical": "Gaara",
+          "aliases": [
+            "desert",
+            "gaara",
+            "gaara of the desert",
+            "sabaku",
+            "sabaku no gaara"
+          ],
+          "favourites": 7667,
+          "rank": "D"
+        },
+        {
+          "canonical": "Jiraiya",
+          "aliases": [
+            "ero",
+            "ero sennin",
+            "jiraiya",
+            "pervy",
+            "pervy sage",
+            "sage",
+            "sennin",
+            "toad",
+            "toad sage"
+          ],
+          "favourites": 6703,
+          "rank": "D"
+        },
+        {
+          "canonical": "Minato Namikaze",
+          "aliases": [
+            "flash",
+            "fourth",
+            "fourth hokage",
+            "konohas",
+            "konohas yellow flash",
+            "minato",
+            "minato namikaze",
+            "namikaze",
+            "yellow",
+            "yondaime",
+            "yondaime hokage"
+          ],
+          "favourites": 6416,
+          "rank": "D"
+        },
+        {
+          "canonical": "Hinata Hyuuga",
+          "aliases": [
+            "byakugan",
+            "byakugan no hime",
+            "byakugan princess",
+            "hime",
+            "hinata",
+            "hinata hyuuga",
+            "hyuuga"
+          ],
+          "favourites": 6067,
+          "rank": "D"
+        },
+        {
+          "canonical": "Pain",
+          "aliases": [
+            "child",
+            "child of the prophecy",
+            "god",
+            "kami",
+            "kono",
+            "kono yo no kyuuseishu",
+            "kyuuseishu",
+            "pain",
+            "paths",
+            "prophecy",
+            "rikudou",
+            "sanninme",
+            "sanninme no rikudou",
+            "saviour",
+            "saviour of this world",
+            "six",
+            "third six paths",
+            "this",
+            "yogen",
+            "yogen no ko"
+          ],
+          "favourites": 5518,
+          "rank": "D"
+        },
+        {
+          "canonical": "Rock Lee",
+          "aliases": [
+            "bushy",
+            "bushy brows",
+            "lee",
+            "rock",
+            "rock lee",
+            "the green beast of konoha"
+          ],
+          "favourites": 5390,
+          "rank": "D"
+        },
+        {
+          "canonical": "Sakura Haruno",
+          "aliases": [
+            "haruno",
+            "sakura",
+            "sakura haruno"
+          ],
+          "favourites": 2913,
+          "rank": "C"
+        },
+        {
+          "canonical": "Guy Might",
+          "aliases": [
+            "aoi",
+            "bushier",
+            "bushier brows sensei",
+            "gekimayu",
+            "gekimayu sensei",
+            "guy",
+            "guy might",
+            "kedakaki",
+            "konoha no kedakaki aoi moujuu",
+            "leafs",
+            "leafs noble green beast",
+            "might",
+            "moujuu",
+            "noble",
+            "sensei"
+          ],
+          "favourites": 2677,
+          "rank": "C"
+        },
+        {
+          "canonical": "Neji Hyuuga",
+          "aliases": [
+            "hyuuga",
+            "neji",
+            "neji hyuuga"
+          ],
+          "favourites": 2615,
+          "rank": "C"
+        },
+        {
+          "canonical": "Tsunade Senju",
+          "aliases": [
+            "legendary",
+            "princess tsunade",
+            "sannin",
+            "senju",
+            "slug",
+            "slug princess",
+            "the legendary sannin",
+            "tsunade",
+            "tsunade senju"
+          ],
+          "favourites": 2609,
+          "rank": "C"
+        },
+        {
+          "canonical": "Orochimaru",
+          "aliases": [
+            "orochimaru"
+          ],
+          "favourites": 1966,
+          "rank": "C"
+        },
+        {
+          "canonical": "Zabuza Momochi",
+          "aliases": [
+            "demon of the hidden mist",
+            "hidden",
+            "kijin",
+            "kirigakure",
+            "kirigakure no kijin",
+            "mist",
+            "momochi",
+            "zabuza",
+            "zabuza momochi"
+          ],
+          "favourites": 1859,
+          "rank": "C"
+        },
+        {
+          "canonical": "Temari",
+          "aliases": [
+            "temari"
+          ],
+          "favourites": 1854,
+          "rank": "C"
+        },
+        {
+          "canonical": "Deidara",
+          "aliases": [
+            "deidara"
+          ],
+          "favourites": 1810,
+          "rank": "C"
+        },
+        {
+          "canonical": "Kurama",
+          "aliases": [
+            "kurama",
+            "kyuubi",
+            "kyuubi no youko",
+            "monster",
+            "monster fox",
+            "nine tailed demon fox",
+            "youko"
+          ],
+          "favourites": 1566,
+          "rank": "C"
+        },
+        {
+          "canonical": "Hashirama Senju",
+          "aliases": [
+            "first",
+            "first hokage",
+            "god of shinobi",
+            "hashirama",
+            "hashirama senju",
+            "senju",
+            "shinobi",
+            "shodaime",
+            "shodaime hokage"
+          ],
+          "favourites": 1051,
+          "rank": "C"
+        },
+        {
+          "canonical": "Ino Yamanaka",
+          "aliases": [
+            "ino",
+            "ino yamanaka",
+            "yamanaka"
+          ],
+          "favourites": 947,
+          "rank": "B"
+        },
+        {
+          "canonical": "Haku",
+          "aliases": [
+            "haku"
+          ],
+          "favourites": 924,
+          "rank": "B"
+        },
+        {
+          "canonical": "Tobirama Senju",
+          "aliases": [
+            "nidaime",
+            "nidaime hokage",
+            "second",
+            "second hokage",
+            "senju",
+            "tobirama",
+            "tobirama senju"
+          ],
+          "favourites": 879,
+          "rank": "B"
+        },
+        {
+          "canonical": "Kiba Inuzuka",
+          "aliases": [
+            "inuzuka",
+            "kiba",
+            "kiba inuzuka"
+          ],
+          "favourites": 779,
+          "rank": "B"
+        },
+        {
+          "canonical": "Tenten",
+          "aliases": [
+            "tenten"
+          ],
+          "favourites": 772,
+          "rank": "B"
+        },
+        {
+          "canonical": "Akamaru",
+          "aliases": [
+            "akamaru"
+          ],
+          "favourites": 734,
+          "rank": "B"
+        },
+        {
+          "canonical": "Iruka Umino",
+          "aliases": [
+            "iruka",
+            "iruka umino",
+            "umino"
+          ],
+          "favourites": 729,
+          "rank": "B"
+        },
+        {
+          "canonical": "Kimimaro Kaguya",
+          "aliases": [
+            "kaguya",
+            "kimimaro",
+            "kimimaro kaguya"
+          ],
+          "favourites": 643,
+          "rank": "B"
+        },
+        {
+          "canonical": "Kisame Hoshigaki",
+          "aliases": [
+            "hoshigaki",
+            "kisame",
+            "kisame hoshigaki",
+            "tailless",
+            "tailless tailed beast"
+          ],
+          "favourites": 613,
+          "rank": "B"
+        },
+        {
+          "canonical": "Asuma Sarutobi",
+          "aliases": [
+            "asuma",
+            "asuma sarutobi",
+            "sarutobi"
+          ],
+          "favourites": 482,
+          "rank": "B"
+        },
+        {
+          "canonical": "Anko Mitarashi",
+          "aliases": [
+            "anko",
+            "anko mitarashi",
+            "mitarashi"
+          ],
+          "favourites": 445,
+          "rank": "B"
+        },
+        {
+          "canonical": "Kabuto Yakushi",
+          "aliases": [
+            "kabuto",
+            "kabuto yakushi",
+            "yakushi"
+          ],
+          "favourites": 441,
+          "rank": "B"
+        },
+        {
+          "canonical": "Genma Shiranui",
+          "aliases": [
+            "genma",
+            "genma shiranui",
+            "shiranui"
+          ],
+          "favourites": 411,
+          "rank": "A"
+        },
+        {
+          "canonical": "Shino Aburame",
+          "aliases": [
+            "aburame",
+            "shino",
+            "shino aburame"
+          ],
+          "favourites": 397,
+          "rank": "A"
+        },
+        {
+          "canonical": "Konohamaru Sarutobi",
+          "aliases": [
+            "konohamaru",
+            "konohamaru sarutobi",
+            "sarutobi"
+          ],
+          "favourites": 389,
+          "rank": "A"
+        },
+        {
+          "canonical": "Hanabi Hyuuga",
+          "aliases": [
+            "hanabi",
+            "hanabi hyuuga",
+            "hyuuga"
+          ],
+          "favourites": 348,
+          "rank": "A"
+        },
+        {
+          "canonical": "Kurenai Yuuhi",
+          "aliases": [
+            "kurenai",
+            "kurenai yuuhi",
+            "yuuhi"
+          ],
+          "favourites": 337,
+          "rank": "A"
+        },
+        {
+          "canonical": "Hiruzen Sarutobi",
+          "aliases": [
+            "hiruzen",
+            "hiruzen sarutobi",
+            "hokage",
+            "professor",
+            "sandaime",
+            "saru",
+            "sarutobi",
+            "the professor",
+            "third"
+          ],
+          "favourites": 323,
+          "rank": "A"
+        },
+        {
+          "canonical": "Chouji Akimichi",
+          "aliases": [
+            "akimichi",
+            "chouji",
+            "chouji akimichi"
+          ],
+          "favourites": 307,
+          "rank": "A"
+        },
+        {
+          "canonical": "Gamabunta",
+          "aliases": [
+            "gamabunta"
+          ],
+          "favourites": 256,
+          "rank": "A"
+        },
+        {
+          "canonical": "Kankuro",
+          "aliases": [
+            "kankuro"
+          ],
+          "favourites": 253,
+          "rank": "A"
+        },
+        {
+          "canonical": "Teuchi",
+          "aliases": [
+            "teuchi"
+          ],
+          "favourites": 250,
+          "rank": "A"
+        },
+        {
+          "canonical": "Pakkun",
+          "aliases": [
+            "pakkun"
+          ],
+          "favourites": 233,
+          "rank": "S"
+        },
+        {
+          "canonical": "Gamakichi",
+          "aliases": [
+            "gamakichi"
+          ],
+          "favourites": 200,
+          "rank": "S"
+        },
+        {
+          "canonical": "Shizune",
+          "aliases": [
+            "shizune"
+          ],
+          "favourites": 199,
+          "rank": "S"
+        },
+        {
+          "canonical": "Shikaku Nara",
+          "aliases": [
+            "nara",
+            "shikaku",
+            "shikaku nara"
+          ],
+          "favourites": 176,
+          "rank": "S"
+        },
+        {
+          "canonical": "Tayuya",
+          "aliases": [
+            "tayuya"
+          ],
+          "favourites": 153,
+          "rank": "S"
+        },
+        {
+          "canonical": "Zetsu",
+          "aliases": [
+            "zetsu"
+          ],
+          "favourites": 153,
+          "rank": "S"
+        },
+        {
+          "canonical": "Gamatatsu",
+          "aliases": [
+            "gamatatsu"
+          ],
+          "favourites": 106,
+          "rank": "S"
+        }
+      ]
+    },
+    {
+      "id": "chars-aot",
+      "prompt": "Name a character from Attack on Titan",
+      "answers": [
+        {
+          "canonical": "Levi",
+          "aliases": [
+            "captain",
+            "captain levi",
+            "heichou",
+            "heishi",
+            "heishichou",
+            "humanitys",
+            "humanitys strongest soldier",
+            "jinrui",
+            "jinrui saikyou no heishi",
+            "levi",
+            "levi heichou",
+            "saikyou",
+            "soldier",
+            "strongest"
+          ],
+          "favourites": 38701,
+          "rank": "E"
+        },
+        {
+          "canonical": "Eren Yeager",
+          "aliases": [
+            "eren",
+            "eren j ger",
+            "eren jaeger",
+            "eren yeager",
+            "ger",
+            "isogi",
+            "maniac",
+            "shi",
+            "shi ni isogi yarou",
+            "suicidal",
+            "suicidal maniac",
+            "yarou",
+            "yeager"
+          ],
+          "favourites": 32079,
+          "rank": "E"
+        },
+        {
+          "canonical": "Mikasa Ackerman",
+          "aliases": [
+            "ackerman",
+            "mikasa",
+            "mikasa ackerman"
+          ],
+          "favourites": 25891,
+          "rank": "E"
+        },
+        {
+          "canonical": "Armin Arlert",
+          "aliases": [
+            "arlelt",
+            "arlert",
+            "armin",
+            "armin arlelt",
+            "armin arlert"
+          ],
+          "favourites": 14290,
+          "rank": "E"
+        },
+        {
+          "canonical": "Hange Zoe",
+          "aliases": [
+            "hange",
+            "hange zo",
+            "hange zoe",
+            "hanji",
+            "hans",
+            "zoe"
+          ],
+          "favourites": 14036,
+          "rank": "D"
+        },
+        {
+          "canonical": "Erwin Smith",
+          "aliases": [
+            "erwin",
+            "erwin smith",
+            "eyebrow",
+            "smith"
+          ],
+          "favourites": 13017,
+          "rank": "D"
+        },
+        {
+          "canonical": "Sasha Blouse",
+          "aliases": [
+            "blouse",
+            "braus",
+            "girl",
+            "imo",
+            "imo onna",
+            "onna",
+            "potato",
+            "potato girl",
+            "sasha",
+            "sasha blouse",
+            "sasha braus"
+          ],
+          "favourites": 8251,
+          "rank": "D"
+        },
+        {
+          "canonical": "Reiner Braun",
+          "aliases": [
+            "braun",
+            "reiner",
+            "reiner braun"
+          ],
+          "favourites": 7825,
+          "rank": "D"
+        },
+        {
+          "canonical": "Jean Kirstein",
+          "aliases": [
+            "face",
+            "horse",
+            "horse face",
+            "jean",
+            "jean kirschtein",
+            "jean kirstein",
+            "jeanie",
+            "kirschtein",
+            "kirstein"
+          ],
+          "favourites": 6293,
+          "rank": "D"
+        },
+        {
+          "canonical": "Annie Leonhart",
+          "aliases": [
+            "annie",
+            "annie leonhart",
+            "leonhart"
+          ],
+          "favourites": 4851,
+          "rank": "D"
+        },
+        {
+          "canonical": "Krista Lenz",
+          "aliases": [
+            "cattle",
+            "cattle taming goddess",
+            "christa",
+            "goddess",
+            "krista",
+            "krista lenz",
+            "lenz",
+            "taming"
+          ],
+          "favourites": 3747,
+          "rank": "D"
+        },
+        {
+          "canonical": "Ymir",
+          "aliases": [
+            "freckles",
+            "freckles ymir",
+            "ymir"
+          ],
+          "favourites": 3237,
+          "rank": "C"
+        },
+        {
+          "canonical": "Connie Springer",
+          "aliases": [
+            "connie",
+            "connie springer",
+            "conny",
+            "springer"
+          ],
+          "favourites": 2333,
+          "rank": "C"
+        },
+        {
+          "canonical": "Narrator",
+          "aliases": [
+            "ber",
+            "ber ttare",
+            "chuy",
+            "d ses",
+            "erz",
+            "erz hlperson",
+            "forteller",
+            "hlperson",
+            "katarite",
+            "narr",
+            "narr tor",
+            "narrador",
+            "narradora",
+            "narrate",
+            "narration",
+            "narrator",
+            "narratore",
+            "ng i d n chuy n",
+            "pripovjeda",
+            "rozpr",
+            "rozpr va",
+            "ses",
+            "tagapagsalaysay",
+            "tor",
+            "ttare",
+            "vypr",
+            "vypr v"
+          ],
+          "favourites": 2187,
+          "rank": "C"
+        },
+        {
+          "canonical": "Bertolt Hoover",
+          "aliases": [
+            "bertholdt",
+            "bertolt",
+            "bertolt hoover",
+            "hoover"
+          ],
+          "favourites": 761,
+          "rank": "C"
+        },
+        {
+          "canonical": "Dot Pixis",
+          "aliases": [
+            "commander",
+            "commander pyxis",
+            "dot",
+            "dot pixis",
+            "dot pyxis",
+            "pixis",
+            "pyxis"
+          ],
+          "favourites": 656,
+          "rank": "C"
+        },
+        {
+          "canonical": "Petra Ral",
+          "aliases": [
+            "petra",
+            "petra ral",
+            "petra rall",
+            "ral",
+            "rall"
+          ],
+          "favourites": 582,
+          "rank": "C"
+        },
+        {
+          "canonical": "Grisha Yeager",
+          "aliases": [
+            "grisha",
+            "grisha jaeger",
+            "grisha yeager",
+            "yeager"
+          ],
+          "favourites": 577,
+          "rank": "C"
+        },
+        {
+          "canonical": "Hitch Dreyse",
+          "aliases": [
+            "dreyse",
+            "hitch",
+            "hitch dreyse"
+          ],
+          "favourites": 542,
+          "rank": "C"
+        },
+        {
+          "canonical": "Marco Bott",
+          "aliases": [
+            "bodt",
+            "bott",
+            "marco",
+            "marco bodt",
+            "marco bott"
+          ],
+          "favourites": 520,
+          "rank": "C"
+        },
+        {
+          "canonical": "Hannes",
+          "aliases": [
+            "hannes"
+          ],
+          "favourites": 449,
+          "rank": "C"
+        },
+        {
+          "canonical": "Carla Yeager",
+          "aliases": [
+            "carla",
+            "carla yeager",
+            "yeager"
+          ],
+          "favourites": 354,
+          "rank": "B"
+        },
+        {
+          "canonical": "Keith Shadis",
+          "aliases": [
+            "keith",
+            "keith shadis",
+            "shadis"
+          ],
+          "favourites": 263,
+          "rank": "B"
+        },
+        {
+          "canonical": "Mike Zacharias",
+          "aliases": [
+            "miche",
+            "mike",
+            "mike zacharias",
+            "zacharias"
+          ],
+          "favourites": 187,
+          "rank": "B"
+        },
+        {
+          "canonical": "Rico Brzenska",
+          "aliases": [
+            "brzenska",
+            "rico",
+            "rico brzenska"
+          ],
+          "favourites": 158,
+          "rank": "B"
+        },
+        {
+          "canonical": "Nanaba",
+          "aliases": [
+            "nanaba"
+          ],
+          "favourites": 140,
+          "rank": "B"
+        },
+        {
+          "canonical": "Marlo Freudenberg",
+          "aliases": [
+            "freudenberg",
+            "marlo",
+            "marlo freudenberg"
+          ],
+          "favourites": 135,
+          "rank": "B"
+        },
+        {
+          "canonical": "Moblit Berner",
+          "aliases": [
+            "berner",
+            "moblit",
+            "moblit berner"
+          ],
+          "favourites": 124,
+          "rank": "B"
+        },
+        {
+          "canonical": "Mina Carolina",
+          "aliases": [
+            "carolina",
+            "mina",
+            "mina carolina"
+          ],
+          "favourites": 53,
+          "rank": "B"
+        },
+        {
+          "canonical": "Nile Dok",
+          "aliases": [
+            "dok",
+            "nile",
+            "nile dok"
+          ],
+          "favourites": 41,
+          "rank": "B"
+        },
+        {
+          "canonical": "Darius Zackly",
+          "aliases": [
+            "darius",
+            "darius zackly",
+            "zackly"
+          ],
+          "favourites": 40,
+          "rank": "B"
+        },
+        {
+          "canonical": "Bean",
+          "aliases": [
+            "bean"
+          ],
+          "favourites": 40,
+          "rank": "B"
+        },
+        {
+          "canonical": "Mikasa no Haha",
+          "aliases": [
+            "haha",
+            "mikasa",
+            "mikasa no haha"
+          ],
+          "favourites": 35,
+          "rank": "B"
+        },
+        {
+          "canonical": "Oluo Bozard",
+          "aliases": [
+            "bozad",
+            "bozard",
+            "oluo",
+            "oluo bozard",
+            "oruo",
+            "oruo bozad"
+          ],
+          "favourites": 32,
+          "rank": "A"
+        },
+        {
+          "canonical": "Sonny",
+          "aliases": [
+            "sonny"
+          ],
+          "favourites": 32,
+          "rank": "A"
+        },
+        {
+          "canonical": "Anka Rheinberger",
+          "aliases": [
+            "anka",
+            "anka rheinberger",
+            "rheinberger"
+          ],
+          "favourites": 25,
+          "rank": "A"
+        },
+        {
+          "canonical": "Armin no Ojii-san",
+          "aliases": [
+            "armin",
+            "armin no ojii san",
+            "armins",
+            "armins grandfather",
+            "grandfather",
+            "ojii",
+            "ojii san",
+            "san"
+          ],
+          "favourites": 22,
+          "rank": "A"
+        },
+        {
+          "canonical": "Mitsumete no Kyojin",
+          "aliases": [
+            "kyojin",
+            "mitsumete",
+            "mitsumete no kyojin",
+            "peering",
+            "peering titan",
+            "titan"
+          ],
+          "favourites": 22,
+          "rank": "A"
+        },
+        {
+          "canonical": "Nick",
+          "aliases": [
+            "minister",
+            "minister nick",
+            "nick"
+          ],
+          "favourites": 21,
+          "rank": "A"
+        },
+        {
+          "canonical": "Samuel Linke-Jackson",
+          "aliases": [
+            "jackson",
+            "linke",
+            "linke jackson",
+            "samuel",
+            "samuel linke jackson"
+          ],
+          "favourites": 21,
+          "rank": "A"
+        },
+        {
+          "canonical": "Thomas Wagner",
+          "aliases": [
+            "thomas",
+            "thomas wagner",
+            "wagner"
+          ],
+          "favourites": 20,
+          "rank": "A"
+        },
+        {
+          "canonical": "Ian Dietrich",
+          "aliases": [
+            "dietrich",
+            "ian",
+            "ian dietrich"
+          ],
+          "favourites": 19,
+          "rank": "A"
+        },
+        {
+          "canonical": "Louise",
+          "aliases": [
+            "louise"
+          ],
+          "favourites": 17,
+          "rank": "A"
+        },
+        {
+          "canonical": "Eld Gin",
+          "aliases": [
+            "eld",
+            "eld gin",
+            "gin"
+          ],
+          "favourites": 16,
+          "rank": "S"
+        },
+        {
+          "canonical": "Kitz Weilman",
+          "aliases": [
+            "kitz",
+            "kitz weilman",
+            "weilman"
+          ],
+          "favourites": 15,
+          "rank": "S"
+        },
+        {
+          "canonical": "Mikasa no Chichi",
+          "aliases": [
+            "chichi",
+            "mikasa",
+            "mikasa no chichi"
+          ],
+          "favourites": 13,
+          "rank": "S"
+        },
+        {
+          "canonical": "Dieter Ness",
+          "aliases": [
+            "dieter",
+            "dieter ness",
+            "ness"
+          ],
+          "favourites": 10,
+          "rank": "S"
+        },
+        {
+          "canonical": "Hugo",
+          "aliases": [
+            "hugo"
+          ],
+          "favourites": 10,
+          "rank": "S"
+        },
+        {
+          "canonical": "Bart",
+          "aliases": [
+            "bart",
+            "barto"
+          ],
+          "favourites": 10,
+          "rank": "S"
+        },
+        {
+          "canonical": "Gustav",
+          "aliases": [
+            "gustav"
+          ],
+          "favourites": 10,
+          "rank": "S"
+        }
+      ]
+    },
+    {
+      "id": "chars-jjk",
+      "prompt": "Name a character from Jujutsu Kaisen",
+      "answers": [
+        {
+          "canonical": "Satoru Gojou",
+          "aliases": [
+            "gojo",
+            "gojou",
+            "satoru",
+            "satoru gojo",
+            "satoru gojou"
+          ],
+          "favourites": 39347,
+          "rank": "E"
+        },
+        {
+          "canonical": "Yuuji Itadori",
+          "aliases": [
+            "high",
+            "itadori",
+            "junior",
+            "sukunas",
+            "sukunas vessel",
+            "the tiger of west junior high",
+            "tiger",
+            "vessel",
+            "west",
+            "yuuji",
+            "yuuji itadori"
+          ],
+          "favourites": 21210,
+          "rank": "E"
+        },
+        {
+          "canonical": "Megumi Fushiguro",
+          "aliases": [
+            "fushiguro",
+            "head",
+            "megumi",
+            "megumi fushiguro",
+            "sea",
+            "sea urchin head",
+            "urchin"
+          ],
+          "favourites": 17418,
+          "rank": "E"
+        },
+        {
+          "canonical": "Kento Nanami",
+          "aliases": [
+            "7 3 sorcerer",
+            "kento",
+            "kento nanami",
+            "nanami",
+            "nanamin",
+            "sorcerer"
+          ],
+          "favourites": 13727,
+          "rank": "E"
+        },
+        {
+          "canonical": "Nobara Kugisaki",
+          "aliases": [
+            "kugisaki",
+            "nobara",
+            "nobara kugisaki"
+          ],
+          "favourites": 13564,
+          "rank": "D"
+        },
+        {
+          "canonical": "Maki Zenin",
+          "aliases": [
+            "maki",
+            "maki zenin",
+            "miss",
+            "miss zenin",
+            "zenin"
+          ],
+          "favourites": 13027,
+          "rank": "D"
+        },
+        {
+          "canonical": "Sukuna",
+          "aliases": [
+            "curses",
+            "disgraced",
+            "disgraced one",
+            "double",
+            "double faced specter",
+            "faced",
+            "fallen",
+            "king",
+            "king of curses",
+            "one",
+            "ryoumen",
+            "ryoumen sukuna",
+            "specter",
+            "sukuna",
+            "the fallen"
+          ],
+          "favourites": 11934,
+          "rank": "D"
+        },
+        {
+          "canonical": "Yuuta Okkotsu",
+          "aliases": [
+            "okkotsu",
+            "yuta",
+            "yuta okkotsu",
+            "yuuta",
+            "yuuta okkotsu"
+          ],
+          "favourites": 11730,
+          "rank": "D"
+        },
+        {
+          "canonical": "Toge Inumaki",
+          "aliases": [
+            "inumaki",
+            "toge",
+            "toge inumaki"
+          ],
+          "favourites": 9783,
+          "rank": "D"
+        },
+        {
+          "canonical": "Suguru Getou",
+          "aliases": [
+            "getou",
+            "suguru",
+            "suguru getou"
+          ],
+          "favourites": 8251,
+          "rank": "D"
+        },
+        {
+          "canonical": "Aoi Toudou",
+          "aliases": [
+            "aoi",
+            "aoi todo",
+            "aoi toudou",
+            "todo",
+            "toudou"
+          ],
+          "favourites": 7311,
+          "rank": "D"
+        },
+        {
+          "canonical": "Chousou",
+          "aliases": [
+            "choso",
+            "chousou"
+          ],
+          "favourites": 6427,
+          "rank": "C"
+        },
+        {
+          "canonical": "Mahito",
+          "aliases": [
+            "mahito",
+            "patchface"
+          ],
+          "favourites": 2944,
+          "rank": "C"
+        },
+        {
+          "canonical": "Kasumi Miwa",
+          "aliases": [
+            "kasumi",
+            "kasumi miwa",
+            "miwa"
+          ],
+          "favourites": 2844,
+          "rank": "C"
+        },
+        {
+          "canonical": "Panda",
+          "aliases": [
+            "panda"
+          ],
+          "favourites": 2508,
+          "rank": "C"
+        },
+        {
+          "canonical": "Shouko Ieiri",
+          "aliases": [
+            "ieiri",
+            "shouko",
+            "shouko ieiri"
+          ],
+          "favourites": 1546,
+          "rank": "C"
+        },
+        {
+          "canonical": "Kinji Hakari",
+          "aliases": [
+            "hakari",
+            "kinji",
+            "kinji hakari"
+          ],
+          "favourites": 1484,
+          "rank": "C"
+        },
+        {
+          "canonical": "Mei Mei",
+          "aliases": [
+            "mei",
+            "mei mei"
+          ],
+          "favourites": 1257,
+          "rank": "C"
+        },
+        {
+          "canonical": "Junpei Yoshino",
+          "aliases": [
+            "junpei",
+            "junpei yoshino",
+            "yoshino"
+          ],
+          "favourites": 1082,
+          "rank": "C"
+        },
+        {
+          "canonical": "Utahime Iori",
+          "aliases": [
+            "iori",
+            "utahime",
+            "utahime iori"
+          ],
+          "favourites": 1044,
+          "rank": "C"
+        },
+        {
+          "canonical": "Yuki Tsukumo",
+          "aliases": [
+            "tsukumo",
+            "yuki",
+            "yuki tsukumo"
+          ],
+          "favourites": 991,
+          "rank": "C"
+        },
+        {
+          "canonical": "Mai Zenin",
+          "aliases": [
+            "mai",
+            "mai zenin",
+            "zenin"
+          ],
+          "favourites": 886,
+          "rank": "B"
+        },
+        {
+          "canonical": "Koukichi Muta",
+          "aliases": [
+            "koukichi",
+            "koukichi muta",
+            "mechamaru",
+            "muta",
+            "ultimate",
+            "ultimate mechamaru"
+          ],
+          "favourites": 494,
+          "rank": "B"
+        },
+        {
+          "canonical": "Jougo",
+          "aliases": [
+            "jogo",
+            "jougo"
+          ],
+          "favourites": 381,
+          "rank": "B"
+        },
+        {
+          "canonical": "Kenjaku",
+          "aliases": [
+            "kenjaku"
+          ],
+          "favourites": 370,
+          "rank": "B"
+        },
+        {
+          "canonical": "Takuma Ino",
+          "aliases": [
+            "ino",
+            "takuma",
+            "takuma ino"
+          ],
+          "favourites": 283,
+          "rank": "B"
+        },
+        {
+          "canonical": "Noritoshi  Kamo",
+          "aliases": [
+            "kamo",
+            "noritoshi",
+            "noritoshi kamo"
+          ],
+          "favourites": 250,
+          "rank": "B"
+        },
+        {
+          "canonical": "Hanami",
+          "aliases": [
+            "hanami"
+          ],
+          "favourites": 207,
+          "rank": "B"
+        },
+        {
+          "canonical": "Momo Nishimiya",
+          "aliases": [
+            "momo",
+            "momo nishimiya",
+            "nishimiya"
+          ],
+          "favourites": 187,
+          "rank": "B"
+        },
+        {
+          "canonical": "Masamichi Yaga",
+          "aliases": [
+            "masamichi",
+            "masamichi yaga",
+            "yaga"
+          ],
+          "favourites": 176,
+          "rank": "B"
+        },
+        {
+          "canonical": "Kiyotaka Ijichi",
+          "aliases": [
+            "ijichi",
+            "kiyotaka",
+            "kiyotaka ijichi"
+          ],
+          "favourites": 175,
+          "rank": "B"
+        },
+        {
+          "canonical": "Akari Nitta",
+          "aliases": [
+            "akari",
+            "akari nitta",
+            "nitta"
+          ],
+          "favourites": 148,
+          "rank": "B"
+        },
+        {
+          "canonical": "Tsumiki Fushiguro",
+          "aliases": [
+            "fushiguro",
+            "tsumiki",
+            "tsumiki fushiguro"
+          ],
+          "favourites": 124,
+          "rank": "B"
+        },
+        {
+          "canonical": "Uraume",
+          "aliases": [
+            "jusoshi",
+            "shiraga",
+            "shiraga no jusoshi",
+            "uraume"
+          ],
+          "favourites": 118,
+          "rank": "A"
+        },
+        {
+          "canonical": "Nobuko Takada",
+          "aliases": [
+            "nobuko",
+            "nobuko takada",
+            "takada"
+          ],
+          "favourites": 112,
+          "rank": "A"
+        },
+        {
+          "canonical": "Nagi Yoshino",
+          "aliases": [
+            "nagi",
+            "nagi yoshino",
+            "yoshino"
+          ],
+          "favourites": 80,
+          "rank": "A"
+        },
+        {
+          "canonical": "Wasuke Itadori",
+          "aliases": [
+            "grandfather",
+            "itadori",
+            "jii",
+            "wasuke",
+            "wasuke itadori",
+            "yujis",
+            "yujis grandfather"
+          ],
+          "favourites": 78,
+          "rank": "A"
+        },
+        {
+          "canonical": "Naobito Zenin",
+          "aliases": [
+            "naobito",
+            "naobito zenin",
+            "zenin"
+          ],
+          "favourites": 73,
+          "rank": "A"
+        },
+        {
+          "canonical": "Dagon",
+          "aliases": [
+            "dagon"
+          ],
+          "favourites": 45,
+          "rank": "A"
+        },
+        {
+          "canonical": "Yoshinobu Gakuganji",
+          "aliases": [
+            "gakuganji",
+            "yoshinobu",
+            "yoshinobu gakuganji"
+          ],
+          "favourites": 41,
+          "rank": "A"
+        },
+        {
+          "canonical": "Haruta Shigemo",
+          "aliases": [
+            "haruta",
+            "haruta shigemo",
+            "shigemo"
+          ],
+          "favourites": 34,
+          "rank": "A"
+        },
+        {
+          "canonical": "Setsuko Sasaki",
+          "aliases": [
+            "sasaki",
+            "setsuko",
+            "setsuko sasaki"
+          ],
+          "favourites": 26,
+          "rank": "A"
+        },
+        {
+          "canonical": "Sam",
+          "aliases": [
+            "sam"
+          ],
+          "favourites": 26,
+          "rank": "A"
+        },
+        {
+          "canonical": "Esou",
+          "aliases": [
+            "eso",
+            "esou"
+          ],
+          "favourites": 17,
+          "rank": "S"
+        },
+        {
+          "canonical": "Kechizu",
+          "aliases": [
+            "kechizu"
+          ],
+          "favourites": 11,
+          "rank": "S"
+        },
+        {
+          "canonical": "Frodo",
+          "aliases": [
+            "frodo"
+          ],
+          "favourites": 10,
+          "rank": "S"
+        },
+        {
+          "canonical": "Yubi no Kishu",
+          "aliases": [
+            "bearer",
+            "finger",
+            "finger bearer",
+            "kishu",
+            "yubi",
+            "yubi no kishu"
+          ],
+          "favourites": 8,
+          "rank": "S"
+        },
+        {
+          "canonical": "Shouta Itou",
+          "aliases": [
+            "ito",
+            "itou",
+            "shota",
+            "shota ito",
+            "shouta",
+            "shouta itou"
+          ],
+          "favourites": 7,
+          "rank": "S"
+        },
+        {
+          "canonical": "Pan-ya",
+          "aliases": [
+            "pan",
+            "pan ya"
+          ],
+          "favourites": 7,
+          "rank": "S"
+        },
+        {
+          "canonical": "Takeshi Iguchi",
+          "aliases": [
+            "iguchi",
+            "takeshi",
+            "takeshi iguchi"
+          ],
+          "favourites": 6,
+          "rank": "S"
+        }
+      ]
+    },
+    {
+      "id": "tag-time-travel",
+      "prompt": "Name an anime featuring Time Travel",
+      "answers": [
+        {
+          "canonical": "ONE PIECE",
+          "aliases": [
+            "allarrembaggio",
+            "one piece",
+            "op",
+            "piece",
+            "tutti",
+            "tutti allarrembaggio",
+            "vua h i t c"
+          ],
+          "favourites": 111340,
+          "rank": "E"
+        },
+        {
+          "canonical": "Steins;Gate",
+          "aliases": [
+            "s g",
+            "steins gate"
+          ],
+          "favourites": 54664,
+          "rank": "E"
+        },
+        {
+          "canonical": "Your Name.",
+          "aliases": [
+            "gestern",
+            "heute",
+            "il tuo nome",
+            "immer",
+            "kimi",
+            "kimi no na wa",
+            "meno",
+            "mi a neved",
+            "name",
+            "neved",
+            "nombre",
+            "nome",
+            "t n c u l g",
+            "tu nombre",
+            "tvoje",
+            "tvoje jm no",
+            "tvoje meno",
+            "twoje",
+            "twoje imi",
+            "your",
+            "your name",
+            "your name gestern heute und f r immer"
+          ],
+          "favourites": 43926,
+          "rank": "E"
+        },
+        {
+          "canonical": "Re:ZERO -Starting Life in Another World-",
+          "aliases": [
+            "cero",
+            "diferente",
+            "different",
+            "empezar",
+            "from",
+            "mundo",
+            "re",
+            "re life in a different world from zero",
+            "re zero",
+            "re zero b t u l i th gi i kh c",
+            "re zero empezar de cero en un mundo diferente",
+            "re zero kara hajimeru isekai seikatsu",
+            "re zero starting life in another world",
+            "rezero"
+          ],
+          "favourites": 36112,
+          "rank": "E"
+        },
+        {
+          "canonical": "Bleach",
+          "aliases": [
+            "bleach"
+          ],
+          "favourites": 33537,
+          "rank": "D"
+        },
+        {
+          "canonical": "Cyberpunk: Edgerunners",
+          "aliases": [
+            "cyberpunk",
+            "cyberpunk edgerunners",
+            "cyberpunk mercen rios",
+            "edgerunners",
+            "mercen",
+            "rios"
+          ],
+          "favourites": 32451,
+          "rank": "D"
+        },
+        {
+          "canonical": "Rascal Does Not Dream of Bunny Girl Senpai",
+          "aliases": [
+            "aobuta",
+            "bunny",
+            "rascal does not dream of bunny girl senpai",
+            "seishun buta yarou wa bunny girl senpai no yume wo minai",
+            "senpai"
+          ],
+          "favourites": 31517,
+          "rank": "D"
+        },
+        {
+          "canonical": "ERASED",
+          "aliases": [
+            "beze",
+            "boku",
+            "boku dake ga inai machi",
+            "bokumachi",
+            "desaparecido",
+            "erased",
+            "inai",
+            "machi",
+            "miasto",
+            "miasto beze mnie",
+            "mnie"
+          ],
+          "favourites": 25933,
+          "rank": "D"
+        },
+        {
+          "canonical": "Puella Magi Madoka Magica",
+          "aliases": [
+            "magical girl madoka magica",
+            "mahou shoujo madoka magica",
+            "mahou shoujo madoka magika",
+            "msmm",
+            "pmmm",
+            "puella magi madoka magica"
+          ],
+          "favourites": 25309,
+          "rank": "D"
+        },
+        {
+          "canonical": "JoJo's Bizarre Adventure: Diamond is Unbreakable",
+          "aliases": [
+            "diamond",
+            "diamond is unbreakable",
+            "jojo no kimyou na bouken diamond wa kudakenai",
+            "jojo no kimyou na bouken part 4 diamond wa kudakenai",
+            "jojos bizarre adventure diamond is unbreakable",
+            "jojos bizarre adventure part 4 diamond is unbreakable",
+            "kudakenai",
+            "le bizzarre avventure di jojo diamond is unbreakable",
+            "unbreakable"
+          ],
+          "favourites": 23735,
+          "rank": "D"
+        },
+        {
+          "canonical": "JUJUTSU KAISEN Season 2",
+          "aliases": [
+            "2",
+            "death",
+            "gyokusetsu",
+            "hidden",
+            "incident",
+            "inventory",
+            "jihen",
+            "jjk",
+            "jjk2",
+            "jujutsu",
+            "jujutsu kaisen 2nd season",
+            "jujutsu kaisen hidden inventory premature death",
+            "jujutsu kaisen kaigyoku gyokusetsu shibuya jihen",
+            "jujutsu kaisen season 2",
+            "jujutsu kaisen shibuya incident",
+            "kaigyoku",
+            "kaisen",
+            "premature",
+            "shibuya"
+          ],
+          "favourites": 23089,
+          "rank": "D"
+        },
+        {
+          "canonical": "Howl‘s Moving Castle",
+          "aliases": [
+            "a v ndorl palota",
+            "ambulant",
+            "ambulante",
+            "andante",
+            "animado",
+            "castello",
+            "castelo",
+            "castillo",
+            "castle",
+            "das wandelnde schloss",
+            "det levande slottet",
+            "det levende slottet",
+            "el castillo ambulante",
+            "el increible castillo vagabundo",
+            "errante",
+            "hauru",
+            "hauru no ugoku shiro",
+            "hinn",
+            "hinn kviki kastali howls",
+            "howl",
+            "howl no ugoku shiro",
+            "howl s moving castle",
+            "howls",
+            "il castello errante di howl",
+            "increible",
+            "kastali",
+            "kviki",
+            "le ch teau ambulant",
+            "levande",
+            "levende",
+            "moving",
+            "ndorl",
+            "o castelo andante",
+            "o castelo animado",
+            "palota",
+            "ruchomy",
+            "ruchomy zamek hauru",
+            "schloss",
+            "shiro",
+            "slottet",
+            "teau",
+            "ugoku",
+            "vagabundo",
+            "wandelnde",
+            "y r yen ato",
+            "zamek"
+          ],
+          "favourites": 23088,
+          "rank": "C"
+        },
+        {
+          "canonical": "Made in Abyss",
+          "aliases": [
+            "abyss",
+            "made",
+            "made in abyss",
+            "n t abyss"
+          ],
+          "favourites": 22696,
+          "rank": "C"
+        },
+        {
+          "canonical": "Solo Leveling",
+          "aliases": [
+            "honjaman",
+            "level",
+            "leveling",
+            "na honjaman level up",
+            "ore dake level up na ken",
+            "solo",
+            "solo leveling"
+          ],
+          "favourites": 21141,
+          "rank": "C"
+        },
+        {
+          "canonical": "JoJo's Bizarre Adventure: Golden Wind",
+          "aliases": [
+            "aureo",
+            "giogio",
+            "golden",
+            "jojo no kimyou na bouken ougon no kaze",
+            "jojos bizarre adventure golden wind",
+            "jojos bizarre adventure part 5",
+            "jojos bizarre adventure vento aureo",
+            "kaze",
+            "le bizzarre avventure di giogio vento aureo",
+            "ougon",
+            "vento",
+            "wind"
+          ],
+          "favourites": 20070,
+          "rank": "C"
+        },
+        {
+          "canonical": "Tokyo Revengers",
+          "aliases": [
+            "r zbun torii din tokio",
+            "revengers",
+            "tokio",
+            "tokyo",
+            "tokyo revengers",
+            "torii",
+            "zbun"
+          ],
+          "favourites": 17054,
+          "rank": "C"
+        },
+        {
+          "canonical": "Clannad: After Story",
+          "aliases": [
+            "after",
+            "clannad",
+            "clannad after story"
+          ],
+          "favourites": 16974,
+          "rank": "C"
+        },
+        {
+          "canonical": "Dragon Ball Z",
+          "aliases": [
+            "b y vi n ng c r ng z",
+            "dbz",
+            "destiny",
+            "dragon ball z",
+            "dragonball z",
+            "whats",
+            "whats my destiny dragon ball",
+            "z"
+          ],
+          "favourites": 15901,
+          "rank": "C"
+        },
+        {
+          "canonical": "Akame ga Kill!",
+          "aliases": [
+            "akame",
+            "akame ga kill",
+            "akame ga kiru",
+            "kill",
+            "kiru",
+            "red eyes sword"
+          ],
+          "favourites": 15777,
+          "rank": "C"
+        },
+        {
+          "canonical": "Charlotte",
+          "aliases": [
+            "charlotte"
+          ],
+          "favourites": 15219,
+          "rank": "C"
+        },
+        {
+          "canonical": "JoJo's Bizarre Adventure: Stardust Crusaders",
+          "aliases": [
+            "dai san bu kujo jotaro mirai e no isan",
+            "jojo no kimyou na bouken part 3 stardust crusaders",
+            "jojo no kimyou na bouken stardust crusaders",
+            "jojos bizarre adventure part 3 stardust crusaders",
+            "jojos bizarre adventure stardust crusaders",
+            "le bizzarre avventure di jojo stardust crusaders"
+          ],
+          "favourites": 13977,
+          "rank": "C"
+        },
+        {
+          "canonical": "Fire Force",
+          "aliases": [
+            "enen",
+            "enen no shouboutai",
+            "fire",
+            "fire force",
+            "force",
+            "shouboutai"
+          ],
+          "favourites": 13066,
+          "rank": "B"
+        },
+        {
+          "canonical": "JoJo's Bizarre Adventure: Stardust Crusaders - Battle in Egypt",
+          "aliases": [
+            "battle",
+            "dai san bu kujo jotaro mirai e no isan",
+            "egipcie",
+            "egypt",
+            "jojo no kimyou na bouken part 3 stardust crusaders egypt hen",
+            "jojo no kimyou na bouken stardust crusaders 2nd season",
+            "jojo no kimyou na bouken stardust crusaders egypt hen",
+            "jojos bizarre adventure part 3 stardust crusaders battle in egypt",
+            "jojos bizarre adventure stardust crusaders 2nd season",
+            "jojos bizarre adventure stardust crusaders battle in egypt",
+            "jojos bizarre adventure stardust crusaders egypt arc",
+            "jojos bizarre adventure stardust crusaders starcie w egipcie",
+            "le bizzarre avventure di jojo stardust crusaders",
+            "starcie"
+          ],
+          "favourites": 12419,
+          "rank": "B"
+        },
+        {
+          "canonical": "Re:ZERO -Starting Life in Another World- Season 2",
+          "aliases": [
+            "re",
+            "re 2",
+            "re zero",
+            "re zero 2",
+            "re zero kara hajimeru isekai seikatsu 2020",
+            "re zero kara hajimeru isekai seikatsu 2nd season",
+            "re zero starting life in another world season 2",
+            "rezero"
+          ],
+          "favourites": 12169,
+          "rank": "B"
+        },
+        {
+          "canonical": "Link Click",
+          "aliases": [
+            "agent",
+            "click",
+            "dailiren",
+            "link",
+            "link click",
+            "shiguang",
+            "shiguang dailiren",
+            "time agent"
+          ],
+          "favourites": 11508,
+          "rank": "B"
+        },
+        {
+          "canonical": "Monogatari Series Second Season",
+          "aliases": [
+            "kabukimonogatari",
+            "koimonogatari",
+            "monogatari series second season",
+            "nekomonogatari",
+            "nekomonogatari white",
+            "onimonogatari",
+            "otorimonogatari",
+            "second",
+            "series",
+            "white"
+          ],
+          "favourites": 11052,
+          "rank": "B"
+        },
+        {
+          "canonical": "Re:ZERO -Starting Life in Another World- Season 2 Part 2",
+          "aliases": [
+            "re",
+            "re 2",
+            "re 2 2",
+            "re zero",
+            "re zero 2 2",
+            "re zero kara hajimeru isekai seikatsu 2021",
+            "re zero kara hajimeru isekai seikatsu 2nd season part 2",
+            "re zero starting life in another world season 2 part 2",
+            "rezero"
+          ],
+          "favourites": 10662,
+          "rank": "B"
+        },
+        {
+          "canonical": "Rascal Does Not Dream of a Dreaming Girl",
+          "aliases": [
+            "ao buta",
+            "dreaming",
+            "rascal does not dream of a dreaming girl",
+            "seishun buta yarou wa yumemiru shoujo no yume wo minai",
+            "yumemiru"
+          ],
+          "favourites": 10392,
+          "rank": "B"
+        },
+        {
+          "canonical": "Re:ZERO -Starting Life in Another World- Season 4",
+          "aliases": [
+            "re zero 4",
+            "re zero kara hajimeru isekai seikatsu 4th season",
+            "re zero starting life in another world season 4",
+            "rezero"
+          ],
+          "favourites": 10173,
+          "rank": "B"
+        },
+        {
+          "canonical": "Summer Time Rendering",
+          "aliases": [
+            "a ilha das sombras",
+            "bright",
+            "bright sun dark shadows",
+            "dark",
+            "ilha",
+            "isla",
+            "la isla de las sombras",
+            "render",
+            "rendering",
+            "shadows",
+            "sombras",
+            "summer",
+            "summer time render",
+            "summer time rendering",
+            "summertime",
+            "summertime render",
+            "tajemnica",
+            "tajemnica wyspy",
+            "wyspy"
+          ],
+          "favourites": 9819,
+          "rank": "B"
+        },
+        {
+          "canonical": "Kamisama Kiss",
+          "aliases": [
+            "ahora",
+            "diosa",
+            "hajimemashita",
+            "jak zosta am b stwem",
+            "kami",
+            "kami sama hajimemashita",
+            "kami sama kiss",
+            "kamisama",
+            "kamisama hajimemashita",
+            "kamisama kiss",
+            "kiss",
+            "sama",
+            "soy una diosa y ahora qu",
+            "spirit",
+            "stwem",
+            "the girl in the world of spirit",
+            "zosta"
+          ],
+          "favourites": 9675,
+          "rank": "B"
+        },
+        {
+          "canonical": "The Tatami Galaxy",
+          "aliases": [
+            "4 tatami mythological chronicles",
+            "galaxy",
+            "mythological",
+            "shinwa",
+            "taikei",
+            "tatami",
+            "the tatami galaxy",
+            "yojo",
+            "yojo han shinwa taikei",
+            "yojohan",
+            "yojohan shinwa taikei",
+            "yojou",
+            "yojou han shinwa taikei",
+            "yojouhan",
+            "yojouhan shinwa taikei"
+          ],
+          "favourites": 9455,
+          "rank": "B"
+        },
+        {
+          "canonical": "Fate/stay night: Unlimited Blade Works",
+          "aliases": [
+            "blade",
+            "fate",
+            "fate stay night unlimited blade works",
+            "fate ubw",
+            "night",
+            "stay",
+            "unlimited",
+            "unlimited blade works",
+            "works"
+          ],
+          "favourites": 8790,
+          "rank": "B"
+        },
+        {
+          "canonical": "Takopi's Original Sin",
+          "aliases": [
+            "genzai",
+            "original",
+            "takopii",
+            "takopii no genzai",
+            "takopis",
+            "takopis original sin"
+          ],
+          "favourites": 8628,
+          "rank": "A"
+        },
+        {
+          "canonical": "Steins;Gate 0",
+          "aliases": [
+            "0",
+            "s g0",
+            "steins gate 0"
+          ],
+          "favourites": 8097,
+          "rank": "A"
+        },
+        {
+          "canonical": "Attack on Titan Final Season THE FINAL CHAPTERS Special 2",
+          "aliases": [
+            "aot",
+            "aot 4",
+            "attack",
+            "attack on titan final season part 3 final arc part 2",
+            "attack on titan final season the final chapters special 2",
+            "attack on titan the final season part 4",
+            "chapters",
+            "edition",
+            "final",
+            "kanketsu",
+            "kouhen",
+            "kyojin",
+            "shingeki",
+            "shingeki no kyojin the final season final edition",
+            "shingeki no kyojin the final season kanketsu hen kouhen",
+            "shingeki no kyojin the final season part 4",
+            "snk",
+            "snk 4",
+            "special",
+            "titan"
+          ],
+          "favourites": 7916,
+          "rank": "A"
+        },
+        {
+          "canonical": "Puella Magi Madoka Magica the Movie -Rebellion-",
+          "aliases": [
+            "hangyaku",
+            "magical girl madoka magica movie 3",
+            "mahou shoujo madoka magica hangyaku no monogatari",
+            "mahou shoujo madoka magika movie 3",
+            "puella magi madoka magica the movie part iii rebellion",
+            "puella magi madoka magica the movie rebellion",
+            "rebellion"
+          ],
+          "favourites": 7574,
+          "rank": "A"
+        },
+        {
+          "canonical": "Vivy -Fluorite Eye's Song-",
+          "aliases": [
+            "fluorite",
+            "song",
+            "vivy",
+            "vivy fluorite eyes song"
+          ],
+          "favourites": 7416,
+          "rank": "A"
+        },
+        {
+          "canonical": "Mushoku Tensei: Jobless Reincarnation Season 3",
+          "aliases": [
+            "3",
+            "dasu",
+            "honki",
+            "ittara",
+            "jobless",
+            "mushoku",
+            "mushoku tensei iii isekai ittara honki dasu",
+            "mushoku tensei isekai ittara honki dasu 3rd season",
+            "mushoku tensei jobless reincarnation season 3",
+            "reincarnation",
+            "tensei"
+          ],
+          "favourites": 7292,
+          "rank": "A"
+        },
+        {
+          "canonical": "The Disappearance of Haruhi Suzumiya",
+          "aliases": [
+            "disappearance",
+            "disparition",
+            "haruhi",
+            "la disparition de haruhi suzumiya",
+            "la scomparsa di haruhi suzumiya",
+            "scomparsa",
+            "shoushitsu",
+            "suzumiya",
+            "suzumiya haruhi no shoushitsu",
+            "the disappearance of haruhi suzumiya"
+          ],
+          "favourites": 7166,
+          "rank": "A"
+        },
+        {
+          "canonical": "Evangelion: 3.0+1.0 Thrice Upon a Time",
+          "aliases": [
+            "3 0 1 01",
+            "esperan",
+            "evangelion",
+            "evangelion 3 0 1 0 thrice upon a time",
+            "evangelion 3 0 1 01 a esperan a",
+            "evangelion 3 0 1 01 od nowa",
+            "evangelion 3 0 1 01 thrice upon a time",
+            "evangelion 3 0 1 01 triple",
+            "evangelion 3 0 1 11",
+            "nowa",
+            "rebuild",
+            "rebuild of evangelion 4 0",
+            "shin",
+            "shin evangelion movie",
+            "thrice",
+            "triple",
+            "upon"
+          ],
+          "favourites": 7140,
+          "rank": "A"
+        },
+        {
+          "canonical": "Dragon Ball Super",
+          "aliases": [
+            "dbs",
+            "dragon ball super",
+            "dragonball super",
+            "super"
+          ],
+          "favourites": 7080,
+          "rank": "A"
+        },
+        {
+          "canonical": "InuYasha",
+          "aliases": [
+            "inu yasha",
+            "inuyasha",
+            "yasha"
+          ],
+          "favourites": 7034,
+          "rank": "A"
+        },
+        {
+          "canonical": "Sword Art Online: Alicization",
+          "aliases": [
+            "3",
+            "alicization",
+            "online",
+            "sao3",
+            "saoiii",
+            "sword art online alicization",
+            "sword art online iii"
+          ],
+          "favourites": 6931,
+          "rank": "S"
+        },
+        {
+          "canonical": "Suzume",
+          "aliases": [
+            "kh a ch t c a n o suzume",
+            "suzume",
+            "suzume no tojimari",
+            "tojimari"
+          ],
+          "favourites": 6929,
+          "rank": "S"
+        },
+        {
+          "canonical": "ReLIFE",
+          "aliases": [
+            "relife"
+          ],
+          "favourites": 6846,
+          "rank": "S"
+        },
+        {
+          "canonical": "Cardcaptor Sakura",
+          "aliases": [
+            "adora",
+            "captor",
+            "captors",
+            "card",
+            "card captor sakura",
+            "card captors",
+            "cardcaptor",
+            "cardcaptor sakura",
+            "cardcaptors",
+            "carta",
+            "cartas",
+            "cartes",
+            "cazadora",
+            "ccs",
+            "chasseuse",
+            "pesca",
+            "pesca la tua carta sakura",
+            "sakura",
+            "sakura a ca adora de cartas",
+            "sakura cazadora de cartas",
+            "sakura chasseuse de cartes",
+            "sakura la ca adora de cartes"
+          ],
+          "favourites": 6813,
+          "rank": "S"
+        },
+        {
+          "canonical": "Re:ZERO -Starting Life in Another World- Season 3",
+          "aliases": [
+            "re zero 3",
+            "re zero kara hajimeru isekai seikatsu 3rd season",
+            "re zero starting life in another world season 3",
+            "rezero"
+          ],
+          "favourites": 6766,
+          "rank": "S"
+        },
+        {
+          "canonical": "Revolutionary Girl Utena",
+          "aliases": [
+            "della",
+            "fillette",
+            "kakumei",
+            "la rivoluzione di utena",
+            "ragazza",
+            "revolutionary",
+            "revolutionary girl utena",
+            "rewolucjonistka",
+            "rewolucjonistka utena",
+            "rivoluzione",
+            "shoujo kakumei utena",
+            "utena",
+            "utena la fillette r volutionnaire",
+            "utena la ragazza della rivoluzione",
+            "volutionnaire"
+          ],
+          "favourites": 6379,
+          "rank": "S"
+        },
+        {
+          "canonical": "Gintama Season 3",
+          "aliases": [
+            "gintama",
+            "gintama season 3"
+          ],
+          "favourites": 6359,
+          "rank": "S"
+        }
+      ]
+    },
+    {
+      "id": "tag-isekai",
+      "prompt": "Name an Isekai anime",
+      "answers": [
+        {
+          "canonical": "Re:ZERO -Starting Life in Another World-",
+          "aliases": [
+            "diferente",
+            "different",
+            "empezar",
+            "re",
+            "re life in a different world from zero",
+            "re zero",
+            "re zero b t u l i th gi i kh c",
+            "re zero empezar de cero en un mundo diferente",
+            "re zero kara hajimeru isekai seikatsu",
+            "re zero starting life in another world",
+            "rezero"
+          ],
+          "favourites": 36112,
+          "rank": "E"
+        },
+        {
+          "canonical": "Bleach",
+          "aliases": [
+            "bleach"
+          ],
+          "favourites": 33537,
+          "rank": "E"
+        },
+        {
+          "canonical": "Mushoku Tensei: Jobless Reincarnation",
+          "aliases": [
+            "jobless reincarnation i will seriously try if i go to another world",
+            "mushoku tensei isekai ittara honki dasu",
+            "mushoku tensei jobless reincarnation",
+            "nghi",
+            "seriously",
+            "th t nghi p chuy n sinh",
+            "will"
+          ],
+          "favourites": 26190,
+          "rank": "E"
+        },
+        {
+          "canonical": "Sword Art Online",
+          "aliases": [
+            "s a o",
+            "sao",
+            "sword art online"
+          ],
+          "favourites": 24688,
+          "rank": "E"
+        },
+        {
+          "canonical": "Spirited Away",
+          "aliases": [
+            "a viagem de chihiro",
+            "away",
+            "c l toria lui chihiro",
+            "chihiro",
+            "chihiro ilmmiid gaskkas",
+            "chihiro og heksene",
+            "chihiro og l gin",
+            "chihiro szellemorsz gban",
+            "chihiros",
+            "chihiros reise ins zauberland",
+            "citt",
+            "el viaje de chihiro",
+            "gaskkas",
+            "gban",
+            "heksene",
+            "henkien",
+            "henkien k tkem",
+            "ilmmiid",
+            "incantata",
+            "kamikakushi",
+            "krainie",
+            "la citt incantata",
+            "le voyage de chihiro",
+            "reise",
+            "ruhlar",
+            "ruhlar n ka",
+            "sen to chihiro no kamikakushi",
+            "spirited",
+            "spirited away",
+            "spirited away w krainie bog w",
+            "szellemorsz",
+            "tkem",
+            "toria",
+            "vaimudest",
+            "vaimudest viidud",
+            "viagem",
+            "viaje",
+            "viidud",
+            "voyage",
+            "zauberland"
+          ],
+          "favourites": 22995,
+          "rank": "D"
+        },
+        {
+          "canonical": "KONOSUBA -God's blessing on this wonderful world!",
+          "aliases": [
+            "bendito",
+            "este",
+            "kono subarashii sekai ni shukufuku wo",
+            "kono subarashii sekai ni syukufuku wo",
+            "konosuba",
+            "konosuba as ben os de deus neste mundo maravilhoso",
+            "konosuba bendito sea este maravilloso mundo",
+            "konosuba gods blessing on this wonderful world",
+            "konosuba sois b ni monde merveilleux",
+            "konosuba un mundo maravilloso",
+            "sois",
+            "syukufuku"
+          ],
+          "favourites": 22651,
+          "rank": "D"
+        },
+        {
+          "canonical": "That Time I Got Reincarnated as a Slime",
+          "aliases": [
+            "bereinkarnasi",
+            "bereinkarnasi malah menjadi slime",
+            "galareta",
+            "jako",
+            "l c t i chuy n sinh th nh slime",
+            "malah",
+            "meine wiedergeburt als schleim in einer anderen welt",
+            "moi quand je me r incarne en slime",
+            "odrodzony",
+            "odrodzony jako galareta",
+            "slime",
+            "tensei shitara slime datta ken",
+            "tensura",
+            "that time i got reincarnated as a slime",
+            "ttigraas",
+            "vita",
+            "vita da slime"
+          ],
+          "favourites": 22606,
+          "rank": "D"
+        },
+        {
+          "canonical": "No Game, No Life",
+          "aliases": [
+            "ngnl",
+            "no game no life",
+            "nogenora"
+          ],
+          "favourites": 18717,
+          "rank": "D"
+        },
+        {
+          "canonical": "The Eminence in Shadow",
+          "aliases": [
+            "kage no jitsuryokusha ni naritakute",
+            "teis",
+            "the eminence in shadow",
+            "to be a power in the shadows",
+            "un giorno sar leminenza grigia"
+          ],
+          "favourites": 16884,
+          "rank": "D"
+        },
+        {
+          "canonical": "The Rising of the Shield Hero",
+          "aliases": [
+            "nariagari",
+            "rising",
+            "shield",
+            "tate",
+            "tate no yuusha no nariagari",
+            "the rising of the shield hero"
+          ],
+          "favourites": 16175,
+          "rank": "D"
+        },
+        {
+          "canonical": "Angel Beats!",
+          "aliases": [
+            "angel",
+            "angel beats",
+            "beats"
+          ],
+          "favourites": 14792,
+          "rank": "D"
+        },
+        {
+          "canonical": "Fairy Tail",
+          "aliases": [
+            "fairy",
+            "fairy tail",
+            "tail"
+          ],
+          "favourites": 14522,
+          "rank": "C"
+        },
+        {
+          "canonical": "Overlord",
+          "aliases": [
+            "over lord",
+            "overlord"
+          ],
+          "favourites": 14304,
+          "rank": "C"
+        },
+        {
+          "canonical": "Mushoku Tensei: Jobless Reincarnation Cour 2",
+          "aliases": [
+            "2",
+            "mushoku tensei isekai ittara honki dasu part 2",
+            "mushoku tensei jobless reincarnation cour 2",
+            "mushoku tensei jobless reincarnation part 2"
+          ],
+          "favourites": 13277,
+          "rank": "C"
+        },
+        {
+          "canonical": "Re:ZERO -Starting Life in Another World- Season 2",
+          "aliases": [
+            "re",
+            "re 2",
+            "re zero",
+            "re zero 2",
+            "re zero kara hajimeru isekai seikatsu 2020",
+            "re zero kara hajimeru isekai seikatsu 2nd season",
+            "re zero starting life in another world season 2",
+            "rezero"
+          ],
+          "favourites": 12169,
+          "rank": "C"
+        },
+        {
+          "canonical": "Re:ZERO -Starting Life in Another World- Season 2 Part 2",
+          "aliases": [
+            "re",
+            "re 2",
+            "re 2 2",
+            "re zero",
+            "re zero 2 2",
+            "re zero kara hajimeru isekai seikatsu 2021",
+            "re zero kara hajimeru isekai seikatsu 2nd season part 2",
+            "re zero starting life in another world season 2 part 2",
+            "rezero"
+          ],
+          "favourites": 10662,
+          "rank": "C"
+        },
+        {
+          "canonical": "Miss Kobayashi's Dragon Maid",
+          "aliases": [
+            "dragon",
+            "kobayashi",
+            "kobayashi san chi no maid dragon",
+            "kobayashi san chi no maidragon",
+            "kobayashis",
+            "maid",
+            "maidragon",
+            "miss",
+            "miss kobayashis dragon maid"
+          ],
+          "favourites": 10535,
+          "rank": "C"
+        },
+        {
+          "canonical": "That Time I Got Reincarnated as a Slime Season 2",
+          "aliases": [
+            "2",
+            "meine wiedergeburt als schleim in einer anderen welt staffel 2",
+            "moi quand je me r incarne en slime saison 2",
+            "slime",
+            "staffel",
+            "tensei shitara slime datta ken 2nd season",
+            "tensura",
+            "tensura 2",
+            "that time i got reincarnated as a slime season 2"
+          ],
+          "favourites": 10173,
+          "rank": "C"
+        },
+        {
+          "canonical": "Re:ZERO -Starting Life in Another World- Season 4",
+          "aliases": [
+            "re zero 4",
+            "re zero kara hajimeru isekai seikatsu 4th season",
+            "re zero starting life in another world season 4",
+            "rezero"
+          ],
+          "favourites": 10173,
+          "rank": "C"
+        },
+        {
+          "canonical": "Saga of Tanya the Evil",
+          "aliases": [
+            "evil",
+            "saga",
+            "saga of tanya the evil",
+            "senki",
+            "tanya",
+            "youjo",
+            "youjo senki"
+          ],
+          "favourites": 9842,
+          "rank": "C"
+        },
+        {
+          "canonical": "KONOSUBA -God's blessing on this wonderful world! 2",
+          "aliases": [
+            "2",
+            "dans",
+            "explosion",
+            "kono subarashii sekai ni shukufuku wo 2",
+            "konosuba",
+            "konosuba 2",
+            "konosuba as ben os de deus neste mundo maravilhoso 2",
+            "konosuba gods blessing on this wonderful world 2",
+            "konosuba un mundo maravilloso 2",
+            "konosuba une explosion dans ce monde merveilleux"
+          ],
+          "favourites": 9200,
+          "rank": "C"
+        },
+        {
+          "canonical": "Mushoku Tensei: Jobless Reincarnation Season 2",
+          "aliases": [
+            "2",
+            "mushoku tensei ii isekai ittara honki dasu",
+            "mushoku tensei ii jobless reincarnation",
+            "mushoku tensei ii reencarnaci n desde cero",
+            "mushoku tensei isekai ittara honki dasu 2nd season",
+            "mushoku tensei jobless reincarnation season 2"
+          ],
+          "favourites": 8171,
+          "rank": "B"
+        },
+        {
+          "canonical": "That Time I Got Reincarnated as a Slime Season 2 Part 2",
+          "aliases": [
+            "2",
+            "2 2",
+            "moi quand je me r incarne en slime saison 2 partie 2",
+            "partie",
+            "slime",
+            "tensei shitara slime datta ken 2nd season part 2",
+            "tensura",
+            "tensura 2",
+            "that time i got reincarnated as a slime season 2 part 2"
+          ],
+          "favourites": 8057,
+          "rank": "B"
+        },
+        {
+          "canonical": "Sonny Boy",
+          "aliases": [
+            "sonny",
+            "sonny boy"
+          ],
+          "favourites": 7433,
+          "rank": "B"
+        },
+        {
+          "canonical": "Mushoku Tensei: Jobless Reincarnation Season 3",
+          "aliases": [
+            "3",
+            "mushoku tensei iii isekai ittara honki dasu",
+            "mushoku tensei isekai ittara honki dasu 3rd season",
+            "mushoku tensei jobless reincarnation season 3"
+          ],
+          "favourites": 7292,
+          "rank": "B"
+        },
+        {
+          "canonical": "WONDER EGG PRIORITY",
+          "aliases": [
+            "priority",
+            "wep",
+            "wonder",
+            "wonder egg priority",
+            "wonegg"
+          ],
+          "favourites": 7273,
+          "rank": "B"
+        },
+        {
+          "canonical": "InuYasha",
+          "aliases": [
+            "inu yasha",
+            "inuyasha",
+            "yasha"
+          ],
+          "favourites": 7034,
+          "rank": "B"
+        },
+        {
+          "canonical": "Sword Art Online: Alicization",
+          "aliases": [
+            "3",
+            "alicization",
+            "sao3",
+            "saoiii",
+            "sword art online alicization",
+            "sword art online iii"
+          ],
+          "favourites": 6931,
+          "rank": "B"
+        },
+        {
+          "canonical": "The Devil is a Part-Timer!",
+          "aliases": [
+            "devil",
+            "hataraku",
+            "hataraku maou sama",
+            "iblis",
+            "maou",
+            "nyambi",
+            "raja",
+            "raja iblis nyambi",
+            "sama",
+            "the devil is a part timer",
+            "timer"
+          ],
+          "favourites": 6840,
+          "rank": "B"
+        },
+        {
+          "canonical": "Re:ZERO -Starting Life in Another World- Season 3",
+          "aliases": [
+            "re zero 3",
+            "re zero kara hajimeru isekai seikatsu 3rd season",
+            "re zero starting life in another world season 3",
+            "rezero"
+          ],
+          "favourites": 6766,
+          "rank": "B"
+        },
+        {
+          "canonical": "The Eminence in Shadow Season 2",
+          "aliases": [
+            "2",
+            "kage no jitsuryokusha ni naritakute 2nd season",
+            "teis 2",
+            "the eminence in shadow season 2",
+            "to be a power in the shadows 2",
+            "un giorno sar leminenza grigia 2"
+          ],
+          "favourites": 6764,
+          "rank": "B"
+        },
+        {
+          "canonical": "Arifureta: From Commonplace to World's Strongest",
+          "aliases": [
+            "arifureta",
+            "arifureta from commonplace to worlds strongest",
+            "arifureta shokugyou de sekai saikyou",
+            "commonplace",
+            "saikyou",
+            "shokugyou",
+            "strongest"
+          ],
+          "favourites": 6632,
+          "rank": "B"
+        },
+        {
+          "canonical": "Sword Art Online II",
+          "aliases": [
+            "2",
+            "ggo",
+            "sao2",
+            "sword art online ii"
+          ],
+          "favourites": 6442,
+          "rank": "B"
+        },
+        {
+          "canonical": "Mushoku Tensei: Jobless Reincarnation Season 2 Part 2",
+          "aliases": [
+            "2",
+            "mushoku tensei ii isekai ittara honki dasu part 2",
+            "mushoku tensei ii jobless reincarnation part 2",
+            "mushoku tensei ii reencarnaci n desde cero",
+            "mushoku tensei isekai ittara honki dasu 2nd season part 2",
+            "mushoku tensei jobless reincarnation season 2 cour 2",
+            "mushoku tensei jobless reincarnation season 2 part 2"
+          ],
+          "favourites": 6396,
+          "rank": "A"
+        },
+        {
+          "canonical": "KONOSUBA -God's blessing on this wonderful world!- Legend of Crimson",
+          "aliases": [
+            "carmes",
+            "crimson",
+            "densetsu",
+            "kono subarashii sekai ni shukufuku wo kurenai densetsu",
+            "konosuba",
+            "konosuba gods blessing on this wonderful world legend of crimson",
+            "konosuba movie",
+            "konosuba un mundo maravilloso la leyenda del carmes",
+            "kurenai",
+            "leyenda"
+          ],
+          "favourites": 6036,
+          "rank": "A"
+        },
+        {
+          "canonical": "No Game, No Life Zero",
+          "aliases": [
+            "ngnl zero",
+            "no game no life movie",
+            "no game no life zero",
+            "nogenora 0"
+          ],
+          "favourites": 6006,
+          "rank": "A"
+        },
+        {
+          "canonical": "Lord of Mysteries",
+          "aliases": [
+            "ch a t huy n b",
+            "clown",
+            "guimi",
+            "guimi zhi zhu xiaochou pian",
+            "lom",
+            "lord of mysteries",
+            "lord of mysteries the clown",
+            "lord of the mysteries",
+            "lotm",
+            "misteri",
+            "mysteries",
+            "pian",
+            "tuan",
+            "tuan misteri",
+            "xiaochou"
+          ],
+          "favourites": 5826,
+          "rank": "A"
+        },
+        {
+          "canonical": "That Time I Got Reincarnated as a Slime Season 4",
+          "aliases": [
+            "4",
+            "aquella",
+            "aquella vez que me convert en slime temporada 4",
+            "convert",
+            "moi quand je me r incarne en slime saison 4",
+            "slime",
+            "temporada",
+            "tensei shitara slime datta ken 4th season part 1 2",
+            "tensura",
+            "tensura 4",
+            "that time i got reincarnated as a slime season 4"
+          ],
+          "favourites": 5804,
+          "rank": "A"
+        },
+        {
+          "canonical": "Overlord III",
+          "aliases": [
+            "3",
+            "over lord 3",
+            "overlord iii"
+          ],
+          "favourites": 5537,
+          "rank": "A"
+        },
+        {
+          "canonical": "Welcome to Demon School! Iruma-kun",
+          "aliases": [
+            "demon",
+            "iruma",
+            "mairimashita",
+            "mairimashita iruma kun",
+            "school",
+            "v o ma gi i r i y iruma kun",
+            "welcome",
+            "welcome to demon school iruma kun"
+          ],
+          "favourites": 5519,
+          "rank": "A"
+        },
+        {
+          "canonical": "TSUKIMICHI -Moonlit Fantasy-",
+          "aliases": [
+            "across",
+            "douchuu",
+            "fantasy",
+            "journey",
+            "michibiku",
+            "moon",
+            "moon led journey across another world",
+            "moonlit",
+            "tsuki",
+            "tsuki ga michibiku isekai douchuu",
+            "tsukimichi",
+            "tsukimichi moonlit fantasy"
+          ],
+          "favourites": 5510,
+          "rank": "A"
+        },
+        {
+          "canonical": "That Time I Got Reincarnated as a Slime Season 3",
+          "aliases": [
+            "3",
+            "moi quand je me r incarne en slime saison 3",
+            "slime",
+            "tensei shitara slime datta ken 3rd season",
+            "tensura",
+            "tensura 3",
+            "that time i got reincarnated as a slime season 3"
+          ],
+          "favourites": 5168,
+          "rank": "A"
+        },
+        {
+          "canonical": "Log Horizon",
+          "aliases": [
+            "horizon",
+            "log horizon"
+          ],
+          "favourites": 4976,
+          "rank": "A"
+        },
+        {
+          "canonical": "Overlord II",
+          "aliases": [
+            "2",
+            "over lord 2",
+            "overlord ii"
+          ],
+          "favourites": 4954,
+          "rank": "S"
+        },
+        {
+          "canonical": "Sentenced to Be a Hero",
+          "aliases": [
+            "9004",
+            "choubatsu",
+            "keimu",
+            "kiroku",
+            "sentenced",
+            "sentenced to be a hero",
+            "shosu",
+            "yuusha kei ni shosu choubatsu yuusha 9004 tai keimu kiroku"
+          ],
+          "favourites": 4763,
+          "rank": "S"
+        },
+        {
+          "canonical": "Overlord IV",
+          "aliases": [
+            "4",
+            "overlord 4",
+            "overlord iv"
+          ],
+          "favourites": 4759,
+          "rank": "S"
+        },
+        {
+          "canonical": "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat",
+          "aliases": [
+            "ansatsu",
+            "ansatsu kizoku",
+            "ansatsusha",
+            "aristocrat",
+            "assassin",
+            "bangsawan",
+            "dunia",
+            "finest",
+            "gets",
+            "kizoku",
+            "lain",
+            "pembunuh",
+            "pembunuh terhebat di dunia reinkarnasi menjadi bangsawan dunia lain",
+            "reinkarnasi",
+            "saikou",
+            "sekai saikou no ansatsusha isekai kizoku ni tensei suru",
+            "suru",
+            "terhebat",
+            "the worlds finest assassin gets reincarnated in another world as an aristocrat"
+          ],
+          "favourites": 4569,
+          "rank": "S"
+        },
+        {
+          "canonical": "BOFURI: I Don't Want to Get Hurt, so I'll Max Out My Defense.",
+          "aliases": [
+            "alors",
+            "being",
+            "bofuri",
+            "bofuri aku tidak ingin terluka jadi seluruh poin status kufokuskan ke pertahanan",
+            "bofuri i dont want to get hurt so ill max out my defense",
+            "bofuri je ne suis pas venue ici pour souffrir alors jai tout mis en d fense",
+            "bougyoryoku",
+            "build",
+            "defense",
+            "dont",
+            "fense",
+            "full",
+            "hate",
+            "hurt",
+            "i hate being in pain so i think ill make a full defense build",
+            "ingin",
+            "itai",
+            "itai no wa iya nano de bougyoryoku ni kyokufuri shitai to omoimasu",
+            "jadi",
+            "kufokuskan",
+            "kyokufuri",
+            "make",
+            "nano",
+            "omoimasu",
+            "pain",
+            "pertahanan",
+            "poin",
+            "pour",
+            "seluruh",
+            "shitai",
+            "souffrir",
+            "status",
+            "suis",
+            "terluka",
+            "think",
+            "tidak",
+            "tout",
+            "venue",
+            "want"
+          ],
+          "favourites": 4505,
+          "rank": "S"
+        },
+        {
+          "canonical": "Gate",
+          "aliases": [
+            "gate",
+            "gate jieitai kanochi nite kaku tatakaeri",
+            "jieitai",
+            "kaku",
+            "kanochi",
+            "nite",
+            "tatakaeri"
+          ],
+          "favourites": 4480,
+          "rank": "S"
+        },
+        {
+          "canonical": "KONOSUBA -God's blessing on this wonderful world! 3",
+          "aliases": [
+            "3",
+            "kono subarashii sekai ni shukufuku wo 3",
+            "konosuba",
+            "konosuba 3",
+            "konosuba gods blessing on this wonderful world 3",
+            "konosuba un mundo maravilloso 3"
+          ],
+          "favourites": 4390,
+          "rank": "S"
+        }
+      ]
+    }
+  ]
+}
